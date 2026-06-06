@@ -2,6 +2,7 @@
 import app from '@/_front/main.js';
 
 // eslint-disable-next-line no-undef
+import element_14723a21_0178_4d92_a7e9_d1dfeaec29a7 from '@/components/elements/element-14723a21-0178-4d92-a7e9-d1dfeaec29a7/src/wwElement.vue';
 import element_1827b154_f2aa_4235_b3f5_1d2e19c4b6cc from '@/components/elements/element-1827b154-f2aa-4235-b3f5-1d2e19c4b6cc/src/wwElement.vue';
 import element_1b1e2173_9b78_42cc_a8ee_a6167caea340 from '@/components/elements/element-1b1e2173-9b78-42cc-a8ee-a6167caea340/src/wwElement.vue';
 import element_21881619_a984_4847_81a9_922c3dbb5853 from '@/components/elements/element-21881619-a984-4847-81a9-922c3dbb5853/src/wwElement.vue';
@@ -18,6 +19,7 @@ import element_deb10a01_5eef_4aa1_9017_1b51c2ad6fd0 from '@/components/elements/
 import element_f4c24d06_bc88_4b62_add3_4d1f8b42221c from '@/components/elements/element-f4c24d06-bc88-4b62-add3-4d1f8b42221c/src/wwElement.vue';
 
 // eslint-disable-next-line no-undef
+app.component('wwobject-14723a21-0178-4d92-a7e9-d1dfeaec29a7', element_14723a21_0178_4d92_a7e9_d1dfeaec29a7);
 app.component('wwobject-1827b154-f2aa-4235-b3f5-1d2e19c4b6cc', element_1827b154_f2aa_4235_b3f5_1d2e19c4b6cc);
 app.component('wwobject-1b1e2173-9b78-42cc-a8ee-a6167caea340', element_1b1e2173_9b78_42cc_a8ee_a6167caea340);
 app.component('wwobject-21881619-a984-4847-81a9-922c3dbb5853', element_21881619_a984_4847_81a9_922c3dbb5853);
