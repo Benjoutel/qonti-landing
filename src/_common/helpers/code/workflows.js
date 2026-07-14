@@ -3,7 +3,7 @@ import { executeComponentAction } from '@/_common/use/useActions.js';
 import { detectInfinityLoop } from '@/_common/helpers/code/workflowsCallstack.js';
 import { applyVariableUpdate } from '@/_common/helpers/updateVariable.js';
 import { getFrontWorkflowCapabilities } from '@/_common/helpers/workflowVersion';
-import { set } from 'lodash';
+import { set } from 'lodash-es';
 import { unref } from 'vue';
 import { useVariablesStore } from '@/pinia/variables.js';
 import { executeBackendWorkflow, parseSSEStreamAsync } from '@/_common/helpers/code/backendWorkflows.js';
@@ -318,7 +318,7 @@ export async function executeWorkflowAction(
                             scopeId: currentVar.scopeId,
                         });
                     }
-                    result = returnFullValue ? newValue : value;
+                    result = returnFullValue ? _.cloneDeep(newValue) : value;
                     break;
                 }
 
@@ -329,19 +329,23 @@ export async function executeWorkflowAction(
                 const innerComponentVariables = context?.component?.componentVariablesConfiguration || {};
 
                 if (innerVariables[action.varId] || innerComponentVariables[action.varId]) {
-                    result = context?.component?.methods?.updateVariable(action.varId, value, {
-                        path,
-                        index,
-                        arrayUpdateType: action.arrayUpdateType,
-                        workflowContext: { workflow, actionId: action.id, executionContext },
-                    });
+                    result = _.cloneDeep(
+                        context?.component?.methods?.updateVariable(action.varId, value, {
+                            path,
+                            index,
+                            arrayUpdateType: action.arrayUpdateType,
+                            workflowContext: { workflow, actionId: action.id, executionContext },
+                        })
+                    );
                 } else if (variablesStore.getConfiguration(action.varId)) {
-                    result = wwLib.wwVariable.updateValue(action.varId, value, {
-                        path,
-                        index,
-                        arrayUpdateType: action.arrayUpdateType,
-                        workflowContext: { workflow, actionId: action.id, executionContext },
-                    });
+                    result = _.cloneDeep(
+                        wwLib.wwVariable.updateValue(action.varId, value, {
+                            path,
+                            index,
+                            arrayUpdateType: action.arrayUpdateType,
+                            workflowContext: { workflow, actionId: action.id, executionContext },
+                        })
+                    );
                 }
 
                 break;
@@ -486,20 +490,16 @@ export async function executeWorkflowAction(
                 const merge = resolveConfig('merge', action.merge, context, { event });
                 const refreshFilter = resolveConfig('refreshFilter', action.refreshFilter, context, { event });
                 const refreshSort = resolveConfig('refreshSort', action.refreshSort, context, { event });
-                await wwLib.wwCollection.updateCollection(
-                    action.collectionId,
-                    data,
-                    {
-                        updateType: action.updateType,
-                        updateIndex,
-                        updateBy: action.updateBy,
-                        idKey,
-                        idValue,
-                        merge,
-                        refreshFilter,
-                        refreshSort,
-                    }
-                );
+                await wwLib.wwCollection.updateCollection(action.collectionId, data, {
+                    updateType: action.updateType,
+                    updateIndex,
+                    updateBy: action.updateBy,
+                    idKey,
+                    idValue,
+                    merge,
+                    refreshFilter,
+                    refreshSort,
+                });
                 break;
             }
             case 'fetch-table-view': {
@@ -584,10 +584,7 @@ export async function executeWorkflowAction(
                      /* wwFront:start */
                     href = wwLib.wwPageHelper.getPagePath(pageId);
                     /* wwFront:end */
-                    const resolvedParameters = Object.keys(action.parameters || {}).reduce((result, param) => {
-                        result[param] = getValue(action.parameters[param], context, { event });
-                        return result;
-                    }, {});
+                    const resolvedParameters = resolveConfig('parameters', action.parameters || {}, context, { event });
                     setResolvedConfig('parameters', resolvedParameters);
                     const variables = wwLib.$store.getters['data/getPageParameterVariablesFromId'](pageId);
                      /* wwFront:start */
@@ -758,10 +755,12 @@ export async function executeWorkflowAction(
                             name: file.name.replace(/[#!@$%^&*()+=\[\]{};':"\\|,<>\? \/]/g, '_'), // Replace problematic characters with underscores
                             type: file.type || file.mimeType,
                             size: file.size,
-                            tag: `${resolveConfig('fileTag', action.fileTag, context, {
-                                event,
-                                recursive: false,
-                            }) || ''}`,
+                            tag: `${
+                                resolveConfig('fileTag', action.fileTag, context, {
+                                    event,
+                                    recursive: false,
+                                }) || ''
+                            }`,
                         }
                     );
 
@@ -1614,7 +1613,7 @@ export async function executeWorkflowAction(
         }
 
         // Generic stream handling
-        if (action.args?.__wwstream === true && Symbol.asyncIterator in result) {
+        if (action.args?.__wwstream === true && result && typeof result === 'object' && Symbol.asyncIterator in result) {
             const chunks = [];
 
             if (internal) {
@@ -2000,7 +1999,7 @@ export const workflowFunctions = {
     },
 };
 
-function convertErrorToObject(err) {
+export function convertErrorToObject(err) {
     const keys = ['name', ...Object.getOwnPropertyNames(err)];
     let error = {};
     for (const key of keys) error[key] = err[key];
