@@ -1,0 +1,9 @@
+# Configuration Netlify de la landing V2 (preprod-landing.qonti.fr).
+# Ce fichier n'est lu que par le site Netlify dont le « dossier de base » est landing-v2.
+# Le site actuel qonti.fr (dossier de base = racine du dépôt) ne le lit pas.
+
+[build]
+  # Pas de commande de build : la page est un simple fichier HTML.
+  command = ""
+  # Chemin relatif au dossier de base : "." = le dossier landing-v2 lui-même.
+  publish = "."
