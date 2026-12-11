@@ -797,7 +797,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open){d.o
       .then(function(r){
         if(r.status===429)throw new Error('Trop de tentatives : réessayez dans quelques minutes.');
         if(!r.ok)throw new Error('');
-        f.reset();say('Merci ! Un e-mail vient de vous être envoyé : cliquez sur le lien qu’il contient pour confirmer votre inscription.');})
+        f.reset();say('Merci ! Votre inscription est enregistrée. Vous pourrez vous désinscrire à tout moment grâce au lien présent dans chaque e-mail.');})
       .catch(function(err){say((err&&err.message)||'L’inscription n’a pas abouti. Réessayez, ou écrivez-nous à contact@qonti.fr.',true);})
       .then(function(){btn.disabled=false;btn.style.opacity='';});
   });
