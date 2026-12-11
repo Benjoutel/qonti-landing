@@ -6,27 +6,42 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Qonti — le quotidien de l’officine, en plus simple</title>
 <meta name="description" content="Qonti, l’environnement de travail des pharmaciens et des équipes officinales : organisation, soins et ressources humaines, au même endroit.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="16x16">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<meta name="theme-color" content="#294237">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
 <style>
-html{scroll-behavior:smooth}body{margin:0}*{box-sizing:border-box}figure{min-width:0}img,svg{max-width:100%}
-a{color:#202420;text-decoration:none}a:hover{color:#294237}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}body{margin:0}*{box-sizing:border-box}figure{min-width:0}img,svg{max-width:100%}
+a{color:#151915;text-decoration:none}a:hover{color:#294237}
 .i{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
-.meta{font-size:13px;color:#6b716b}
+.meta{font-size:14px;color:#525852}
 .eye{margin:0;font-size:14px;font-weight:600;color:#294237}
 .h2{margin:0;font-size:46px;line-height:1.1;font-weight:600;letter-spacing:-0.025em}
-.lead{margin:0;font-size:19px;line-height:1.55;color:#4f554f;max-width:600px}
-.win{background:#fff;border:1px solid #e7e9e6;border-radius:16px;box-shadow:0 30px 60px -40px rgb(32 36 32 / 0.25);overflow:hidden}
-.nav{display:flex;align-items:center;gap:10px;min-height:34px;padding:0 10px;border-radius:9px;color:#454b45;font-size:13px}
-.c{width:20px;height:20px;border:1.5px solid #a9b0a8;border-radius:50%;flex-shrink:0;box-sizing:border-box}
-.cap{margin:14px 0 0;font-size:13px;color:#6b716b}
-.feat{margin:0;font-size:14px;color:#6b716b;letter-spacing:0.01em}
+.lead{margin:0;font-size:19px;line-height:1.55;color:#383e38;max-width:600px}
+.win{background:#fff;border:1px solid #d6dad5;border-radius:16px;box-shadow:0 30px 60px -40px rgb(32 36 32 / 0.25);overflow:hidden}
+.nav{display:flex;align-items:center;gap:10px;min-height:34px;padding:0 10px;border-radius:9px;color:#323732;font-size:14px}
+.c{width:20px;height:20px;border:1.5px solid #868d85;border-radius:50%;flex-shrink:0;box-sizing:border-box}
+.cap{margin:14px 0 0;font-size:14px;color:#525852}
+.feat{margin:0;font-size:15px;color:#525852;letter-spacing:0.01em}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;background:#294237;color:#fff;font-weight:500;font-size:16px}
 .btn:hover{background:#1d3128;color:#fff}
 .lnk{display:inline-flex;align-items:center;gap:8px;min-height:48px;font-weight:500;color:#294237}
-.rule{border-top:1px solid #e7e9e6}
+.rule{border-top:1px solid #d6dad5}
 
+.login{position:relative}
+.login summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:12px 14px;border-radius:999px}
+.login summary::-webkit-details-marker{display:none}
+.login summary:hover,.login[open] summary{color:#294237;background:#f1f3f0}
+.login summary:focus-visible{outline:2px solid #294237;outline-offset:2px}
+.login[open] summary svg{transform:rotate(180deg)}
+.login-menu{position:absolute;right:0;top:calc(100% + 8px);z-index:20;width:300px;max-width:calc(100vw - 40px);background:#fff;border:1px solid #d6dad5;border-radius:14px;box-shadow:0 20px 40px -24px rgb(32 36 32 / 0.35);padding:6px;display:flex;flex-direction:column}
+.login-menu a{display:flex;flex-direction:column;gap:2px;padding:12px 14px;border-radius:10px}
+.login-menu a:hover,.login-menu a:focus-visible{background:#f1f3f0;color:#151915}
+.login-menu strong{font-weight:600;font-size:15px}
+.login-menu span{font-size:14px;color:#525852}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 @media (max-width: 860px){
   .mainnav{display:none!important}
@@ -47,29 +62,35 @@ a{color:#202420;text-decoration:none}a:hover{color:#294237}
   .lead{font-size:17px!important}
   .win aside{display:none!important}
   .win [style*="padding:56px 48px"]{padding:28px 20px!important}
-  [style*="border-left:1px solid #e7e9e6;padding-left:32px"]{border-left:0!important;padding-left:0!important;border-top:1px solid #e7e9e6}
+  [style*="border-left:1px solid #d6dad5;padding-left:32px"]{border-left:0!important;padding-left:0!important;border-top:1px solid #d6dad5}
   [style*="text-align:right"]{text-align:left!important;margin-left:0!important}
   [style*="border-radius:20px;padding:40px"]{padding:12px!important}
-  [style*="padding:36px 40px 0"],[style*="padding:36px 0 0 40px"]{padding:32px 0 0!important;border-left:0!important;border-top:1px solid #e7e9e6;margin-top:32px}
-  [style*="background:#f7f8f6;border-left:1px solid #e7e9e6;border-right"]{border-left:0!important;border-right:0!important;border-top:1px solid #e7e9e6;border-bottom:1px solid #e7e9e6}
+  [style*="padding:36px 40px 0"],[style*="padding:36px 0 0 40px"]{padding:32px 0 0!important;border-left:0!important;border-top:1px solid #d6dad5;margin-top:32px}
+  [style*="background:#f1f3f0;border-left:1px solid #d6dad5;border-right"]{border-left:0!important;border-right:0!important;border-top:1px solid #d6dad5;border-bottom:1px solid #d6dad5}
   [style*="repeat(5,minmax(0,1fr))"]{grid-template-columns:repeat(5,minmax(96px,1fr))!important;overflow-x:auto;padding-bottom:4px}
 }
 @media (max-width: 420px){.cta-top{display:none!important}}
 </style>
 </head>
 <body>
-<div style="background:#ffffff;color:#202420;font-family:'Inter',sans-serif;font-size:17px;line-height:1.55">
+<div style="background:#ffffff;color:#151915;font-family:'Inter',sans-serif;font-size:17px;line-height:1.55">
 
 <!-- 1 · NAVIGATION -->
 <header style="max-width:1200px;margin:0 auto;padding:22px 40px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
   <a href="#top" style="display:flex;align-items:center;gap:10px;font-weight:600;font-size:19px;letter-spacing:-0.01em">
     <span aria-hidden="true" style="width:26px;height:26px;border-radius:8px;background:#294237;color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:600">Q</span>Qonti</a>
-  <nav class="mainnav" aria-label="Navigation principale" style="display:flex;flex-wrap:wrap;gap:32px;font-size:15px;color:#4f554f">
+  <nav class="mainnav" aria-label="Navigation principale" style="display:flex;flex-wrap:wrap;gap:32px;font-size:15px;color:#383e38">
     <a href="#decouvrir">Découvrir</a><a href="#equipes">Pour les équipes</a><a href="#ecosysteme">Écosystème</a><a href="#tarifs">Tarifs</a>
   </nav>
   <div style="display:flex;align-items:center;gap:8px;font-size:15px">
-    <a href="https://onev2.qonti.fr" style="padding:12px 14px">Connexion</a>
-    <a href="https://onev2.qonti.fr" class="cta-top" style="display:inline-flex;align-items:center;min-height:40px;padding:0 18px;border-radius:999px;border:1px solid #dfe2de;font-weight:500">Créer mon espace</a>
+    <details class="login">
+      <summary>Connexion <svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width:14px;height:14px"><path d="m6 9 6 6 6-6"/></svg></summary>
+      <div class="login-menu">
+        <a href="https://p-one.qonti.fr/login"><strong>Qonti One</strong><span>Pour le pharmacien : organisation, soins, RH</span></a>
+        <a href="https://p-back.qonti.fr/connexion"><strong>Qonti Back</strong><span>Pour l’équipe : procédures et agenda de l’officine</span></a>
+      </div>
+    </details>
+    <a href="https://p-one.qonti.fr/signup" class="cta-top" style="display:inline-flex;align-items:center;min-height:40px;padding:0 18px;border-radius:999px;border:1px solid #c9cfc8;font-weight:500">Créer mon espace</a>
   </div>
 </header>
 
@@ -79,7 +100,7 @@ a{color:#202420;text-decoration:none}a:hover{color:#294237}
   <h1 style="margin:0;max-width:880px;font-size:74px;line-height:1.04;font-weight:600;letter-spacing:-0.035em">Le quotidien de l’officine, en plus simple.</h1>
   <p class="lead" style="margin-top:28px;max-width:620px">Organisez votre travail, accédez aux connaissances et retrouvez vos outils dans un environnement de travail unique.</p>
   <div style="margin-top:40px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:20px">
-    <a class="btn" href="https://onev2.qonti.fr">Découvrir Qonti</a>
+    <a class="btn" href="https://p-one.qonti.fr/signup">Découvrir Qonti</a>
     <a class="lnk" href="#demo">Voir Qonti en action <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
   </div>
   <p class="meta" style="margin:16px 0 0">Gratuit pour démarrer · sans carte bancaire</p>
@@ -89,28 +110,28 @@ a{color:#202420;text-decoration:none}a:hover{color:#294237}
 <div id="demo" style="max-width:1200px;margin:0 auto;padding:80px 40px 0">
   <figure style="margin:0">
     <div class="win" style="display:flex;flex-wrap:wrap;min-height:640px;text-align:left">
-      <aside style="flex:0 1 220px;box-sizing:border-box;background:#f7f8f6;padding:18px 10px;display:flex;flex-direction:column;gap:2px">
+      <aside style="flex:0 1 220px;box-sizing:border-box;background:#f1f3f0;padding:18px 10px;display:flex;flex-direction:column;gap:2px">
         <span style="padding:0 10px 14px;font-weight:600;font-size:14px">Pharmacie des Tilleuls</span>
-        <span style="display:flex;align-items:center;gap:10px;height:34px;padding:0 10px;margin-bottom:12px;border-radius:9px;background:#eceee9;color:#6b716b;font-size:13px"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>Rechercher ou demander</span>
-        <span class="nav" style="background:#fff;color:#202420;font-weight:600;box-shadow:0 1px 2px rgb(32 36 32 / 0.06)"><svg class="i" viewBox="0 0 24 24" style="color:#294237" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Accueil</span>
-        <span class="nav"><svg class="i" viewBox="0 0 24 24" style="color:#6b8a7a" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Organisation</span>
-        <span class="nav"><svg class="i" viewBox="0 0 24 24" style="color:#6b8a7a" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7z"/></svg>Soins</span>
-        <span class="nav"><svg class="i" viewBox="0 0 24 24" style="color:#6b8a7a" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>Ressources humaines</span>
-        <span class="nav"><svg class="i" viewBox="0 0 24 24" style="color:#6b8a7a" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2zM22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg>Qonti Back</span>
-        <span class="nav"><svg class="i" viewBox="0 0 24 24" style="color:#6b8a7a" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Outils</span>
+        <span style="display:flex;align-items:center;gap:10px;height:34px;padding:0 10px;margin-bottom:12px;border-radius:9px;background:#eceee9;color:#525852;font-size:14px"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>Rechercher ou demander</span>
+        <span class="nav" style="background:#fff;color:#151915;font-weight:600;box-shadow:0 1px 2px rgb(32 36 32 / 0.06)"><svg class="i" viewBox="0 0 24 24" style="color:#294237" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Accueil</span>
+        <span class="nav"><svg class="i" viewBox="0 0 24 24" style="color:#4f6f5f" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Organisation</span>
+        <span class="nav"><svg class="i" viewBox="0 0 24 24" style="color:#4f6f5f" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7z"/></svg>Soins</span>
+        <span class="nav"><svg class="i" viewBox="0 0 24 24" style="color:#4f6f5f" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>Ressources humaines</span>
+        <span class="nav"><svg class="i" viewBox="0 0 24 24" style="color:#4f6f5f" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2zM22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg>Qonti Back</span>
+        <span class="nav"><svg class="i" viewBox="0 0 24 24" style="color:#4f6f5f" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Outils</span>
       </aside>
       <div style="flex:999 1 480px;min-width:0;box-sizing:border-box;padding:56px 48px 48px">
         <div style="max-width:560px;margin:0 auto;display:flex;flex-direction:column;gap:36px">
           <div style="display:flex;flex-direction:column;gap:14px">
-            <span style="color:#4f554f;font-size:15px">Bonjour, Claire.</span>
+            <span style="color:#383e38;font-size:15px">Bonjour, Claire.</span>
             <div style="display:flex;align-items:baseline;gap:12px"><span style="font-size:30px;font-weight:700;letter-spacing:-0.02em">Aujourd’hui</span><span class="meta" style="margin-left:auto">Mardi 12 janvier</span></div>
-            <div style="display:flex;align-items:center;gap:12px"><span style="flex:1;height:4px;border-radius:2px;background:#e7ede8"><span style="display:block;width:33%;height:4px;border-radius:2px;background:#294237"></span></span><span class="meta">1 sur 3</span></div>
+            <div style="display:flex;align-items:center;gap:12px"><span style="flex:1;height:4px;border-radius:2px;background:#dde7df"><span style="display:block;width:33%;height:4px;border-radius:2px;background:#294237"></span></span><span class="meta">1 sur 3</span></div>
           </div>
           <div style="display:flex;flex-direction:column;gap:4px;font-size:15px">
-            <span style="font-size:13px;font-weight:600;color:#294237">Ce matin</span>
-            <div style="display:flex;gap:14px;padding:10px 0;color:#6b716b"><span class="c" style="background:#294237;border-color:#294237"></span><span style="text-decoration:line-through">Consulter la veille</span></div>
+            <span style="font-size:14px;font-weight:600;color:#294237">Ce matin</span>
+            <div style="display:flex;gap:14px;padding:10px 0;color:#525852"><span class="c" style="background:#294237;border-color:#294237"></span><span style="text-decoration:line-through">Consulter la veille</span></div>
             <div style="display:flex;gap:14px;padding:10px 0"><span class="c"></span><span style="display:flex;flex-direction:column"><span>Vérifier les produits périmés</span><span class="meta">Routine du mardi · procédure liée</span></span></div>
-            <span style="margin-top:14px;font-size:13px;font-weight:600;color:#294237">Cet après-midi</span>
+            <span style="margin-top:14px;font-size:14px;font-weight:600;color:#294237">Cet après-midi</span>
             <div style="display:flex;gap:14px;padding:10px 0"><span class="c"></span><span style="display:flex;flex-direction:column;flex:1"><span>Vérifier la navette comptable</span><span class="meta">À envoyer au cabinet avant le 15</span></span></div>
           </div>
           <div style="display:flex;flex-direction:column;gap:10px;font-size:15px">
@@ -135,9 +156,9 @@ a{color:#202420;text-decoration:none}a:hover{color:#294237}
   <div style="margin-top:96px;position:relative">
     <div aria-hidden="true" style="position:absolute;left:16.6%;right:16.6%;top:9px;height:1px;background:#d5dad4"></div>
     <ol style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:48px;position:relative">
-      <li style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px"><span aria-hidden="true" style="width:19px;height:19px;border-radius:50%;background:#fff;border:1.5px solid #294237;box-sizing:border-box"></span><span class="meta">Quoi</span><strong style="font-size:21px;font-weight:600;letter-spacing:-0.01em">Savoir ce qu’il y a à faire.</strong><span style="color:#4f554f;max-width:300px">Retrouvez vos tâches, vos rendez-vous et vos routines.</span></li>
-      <li style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px"><span aria-hidden="true" style="width:19px;height:19px;border-radius:50%;background:#fff;border:1.5px solid #294237;box-sizing:border-box"></span><span class="meta">Comment</span><strong style="font-size:21px;font-weight:600;letter-spacing:-0.01em">Savoir comment le faire.</strong><span style="color:#4f554f;max-width:300px">Accédez aux connaissances, aux procédures et aux recommandations utiles.</span></li>
-      <li style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px"><span aria-hidden="true" style="width:19px;height:19px;border-radius:50%;background:#294237;box-sizing:border-box"></span><span class="meta">Avec quoi</span><strong style="font-size:21px;font-weight:600;letter-spacing:-0.01em">Pouvoir le faire.</strong><span style="color:#4f554f;max-width:300px">Utilisez directement les outils adaptés à votre situation.</span></li>
+      <li style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px"><span aria-hidden="true" style="width:19px;height:19px;border-radius:50%;background:#fff;border:1.5px solid #294237;box-sizing:border-box"></span><span class="meta">Quoi</span><strong style="font-size:21px;font-weight:600;letter-spacing:-0.01em">Savoir ce qu’il y a à faire.</strong><span style="color:#383e38;max-width:300px">Retrouvez vos tâches, vos rendez-vous et vos routines.</span></li>
+      <li style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px"><span aria-hidden="true" style="width:19px;height:19px;border-radius:50%;background:#fff;border:1.5px solid #294237;box-sizing:border-box"></span><span class="meta">Comment</span><strong style="font-size:21px;font-weight:600;letter-spacing:-0.01em">Savoir comment le faire.</strong><span style="color:#383e38;max-width:300px">Accédez aux connaissances, aux procédures et aux recommandations utiles.</span></li>
+      <li style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px"><span aria-hidden="true" style="width:19px;height:19px;border-radius:50%;background:#294237;box-sizing:border-box"></span><span class="meta">Avec quoi</span><strong style="font-size:21px;font-weight:600;letter-spacing:-0.01em">Pouvoir le faire.</strong><span style="color:#383e38;max-width:300px">Utilisez directement les outils adaptés à votre situation.</span></li>
     </ol>
   </div>
 </section>
@@ -149,25 +170,25 @@ a{color:#202420;text-decoration:none}a:hover{color:#294237}
     <h2 class="h2">Votre environnement de travail.</h2>
     <p class="lead">Un espace cohérent pour organiser, accompagner et prendre en charge. Trois espaces complémentaires, une seule navigation.</p>
   </div>
-  <nav aria-label="Les trois espaces de Qonti One" style="margin-top:64px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));border-top:1px solid #e7e9e6">
+  <nav aria-label="Les trois espaces de Qonti One" style="margin-top:64px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));border-top:1px solid #d6dad5">
     <a href="#organisation" style="padding-top:40px;padding-right:32px;display:flex;flex-direction:column;gap:14px">
-      <span aria-hidden="true" style="width:48px;height:48px;border-radius:14px;background:#e7ede8;color:#294237;display:flex;align-items:center;justify-content:center;flex-shrink:0"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18m-12 6 2 2 4-4"/></svg></span>
+      <span aria-hidden="true" style="width:48px;height:48px;border-radius:14px;background:#dde7df;color:#294237;display:flex;align-items:center;justify-content:center;flex-shrink:0"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18m-12 6 2 2 4-4"/></svg></span>
       <span style="margin-top:6px;font-size:30px;font-weight:600;letter-spacing:-0.02em;line-height:1.15">Organisation</span>
-      <span style="color:#4f554f;font-size:17px">Ce qu’il y a à faire, quand le faire.</span>
+      <span style="color:#383e38;font-size:17px">Ce qu’il y a à faire, quand le faire.</span>
       <span class="meta">Agenda de l’équipe, routines, tâches, échéances</span>
       <span style="margin-top:6px;color:#294237;font-weight:500;font-size:15px">Découvrir l’espace →</span>
     </a>
-    <a href="#soins" style="border-left:1px solid #e7e9e6;padding-left:32px;padding-top:40px;padding-right:32px;display:flex;flex-direction:column;gap:14px">
-      <span aria-hidden="true" style="width:48px;height:48px;border-radius:14px;background:#e7ede8;color:#294237;display:flex;align-items:center;justify-content:center;flex-shrink:0"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7z"/></svg></span>
+    <a href="#soins" style="border-left:1px solid #d6dad5;padding-left:32px;padding-top:40px;padding-right:32px;display:flex;flex-direction:column;gap:14px">
+      <span aria-hidden="true" style="width:48px;height:48px;border-radius:14px;background:#dde7df;color:#294237;display:flex;align-items:center;justify-content:center;flex-shrink:0"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7z"/></svg></span>
       <span style="margin-top:6px;font-size:30px;font-weight:600;letter-spacing:-0.02em;line-height:1.15">Soins</span>
-      <span style="color:#4f554f;font-size:17px">Comment le faire, avec les bonnes sources.</span>
+      <span style="color:#383e38;font-size:17px">Comment le faire, avec les bonnes sources.</span>
       <span class="meta">Chat métier, livres et procédures, recommandations, entretiens</span>
       <span style="margin-top:6px;color:#294237;font-weight:500;font-size:15px">Découvrir l’espace →</span>
     </a>
-    <a href="#rh" style="border-left:1px solid #e7e9e6;padding-left:32px;padding-top:40px;padding-right:32px;display:flex;flex-direction:column;gap:14px">
-      <span aria-hidden="true" style="width:48px;height:48px;border-radius:14px;background:#e7ede8;color:#294237;display:flex;align-items:center;justify-content:center;flex-shrink:0"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/><circle cx="9" cy="7" r="4"/></svg></span>
+    <a href="#rh" style="border-left:1px solid #d6dad5;padding-left:32px;padding-top:40px;padding-right:32px;display:flex;flex-direction:column;gap:14px">
+      <span aria-hidden="true" style="width:48px;height:48px;border-radius:14px;background:#dde7df;color:#294237;display:flex;align-items:center;justify-content:center;flex-shrink:0"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/><circle cx="9" cy="7" r="4"/></svg></span>
       <span style="margin-top:6px;font-size:30px;font-weight:600;letter-spacing:-0.02em;line-height:1.15">Ressources humaines</span>
-      <span style="color:#4f554f;font-size:17px">L’équipe, ses horaires, son suivi.</span>
+      <span style="color:#383e38;font-size:17px">L’équipe, ses horaires, son suivi.</span>
       <span class="meta">Fiches, plannings, absences, navette</span>
       <span style="margin-top:6px;color:#294237;font-weight:500;font-size:15px">Découvrir l’espace →</span>
     </a>
@@ -178,29 +199,29 @@ a{color:#202420;text-decoration:none}a:hover{color:#294237}
 <!-- Espace 1 · Organisation -->
 <section id="organisation" style="margin-top:160px;padding:0 0 160px">
   <div style="max-width:1200px;margin:0 auto;padding:0 40px">
-    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:20px 24px;padding-bottom:36px;margin-bottom:72px;border-bottom:1px solid #dfe2de">
-      <span aria-hidden="true" style="width:64px;height:64px;border-radius:18px;background:#e7ede8;color:#294237;display:flex;align-items:center;justify-content:center;flex-shrink:0"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18m-12 6 2 2 4-4"/></svg></span>
+    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:20px 24px;padding-bottom:36px;margin-bottom:72px;border-bottom:1px solid #c9cfc8">
+      <span aria-hidden="true" style="width:64px;height:64px;border-radius:18px;background:#dde7df;color:#294237;display:flex;align-items:center;justify-content:center;flex-shrink:0"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18m-12 6 2 2 4-4"/></svg></span>
       <div style="display:flex;flex-direction:column;gap:2px"><span class="meta" style="font-size:14px">Espace 1 sur 3</span><h3 style="margin:0;font-size:60px;line-height:1.05;font-weight:600;letter-spacing:-0.035em">Organisation</h3></div>
-      <span style="margin-left:auto;max-width:380px;text-align:right;font-size:15px;color:#4f554f">Agenda · Routines · Tâches · Échéances · Ressources associées</span>
+      <span style="margin-left:auto;max-width:380px;text-align:right;font-size:15px;color:#383e38">Agenda · Routines · Tâches · Échéances · Ressources associées</span>
     </div>
     <div style="display:flex;flex-wrap:wrap;align-items:center;gap:80px">
       <div style="flex:1 1 380px;display:flex;flex-direction:column;gap:20px">
         <h4 style="margin:0;font-size:38px;line-height:1.12;font-weight:600;letter-spacing:-0.02em">Ne plus avoir à penser à tout.</h4>
-        <p style="margin:0;color:#4f554f;max-width:460px;font-size:18px">Organisez votre quotidien, anticipez les échéances et mettez en place des routines adaptées au fonctionnement de votre officine.</p>
+        <p style="margin:0;color:#383e38;max-width:460px;font-size:18px">Organisez votre quotidien, anticipez les échéances et mettez en place des routines adaptées au fonctionnement de votre officine.</p>
       </div>
       <figure style="flex:1.3 1 520px;margin:0">
-        <div style="background:#f7f8f6;border-radius:20px;padding:40px">
+        <div style="background:#f1f3f0;border-radius:20px;padding:40px">
           <div class="win" style="padding:28px;display:flex;flex-direction:column;gap:20px">
             <span style="font-size:19px;font-weight:600">Nouvelle routine</span>
-            <div style="display:flex;flex-direction:column;gap:8px"><span style="font-size:13px;font-weight:600;color:#294237">Titre</span><span style="min-height:42px;display:flex;align-items:center;padding:0 12px;border:1px solid #dfe2de;border-radius:10px;font-size:15px">Vérifier la navette comptable</span></div>
-            <div style="display:flex;flex-direction:column;gap:8px"><span style="font-size:13px;font-weight:600;color:#294237">Quand</span>
-              <div style="display:flex;gap:4px;padding:4px;border-radius:10px;background:#f7f8f6;font-size:14px;color:#454b45"><span style="padding:7px 12px">Chaque jour</span><span style="padding:7px 12px">Chaque semaine</span><span style="padding:7px 12px;border-radius:8px;background:#fff;color:#202420;font-weight:600;box-shadow:0 1px 2px rgb(32 36 32 / 0.08)">Chaque mois</span></div>
+            <div style="display:flex;flex-direction:column;gap:8px"><span style="font-size:14px;font-weight:600;color:#294237">Titre</span><span style="min-height:42px;display:flex;align-items:center;padding:0 12px;border:1px solid #c9cfc8;border-radius:10px;font-size:15px">Vérifier la navette comptable</span></div>
+            <div style="display:flex;flex-direction:column;gap:8px"><span style="font-size:14px;font-weight:600;color:#294237">Quand</span>
+              <div style="display:flex;gap:4px;padding:4px;border-radius:10px;background:#f1f3f0;font-size:14px;color:#323732"><span style="padding:7px 12px">Chaque jour</span><span style="padding:7px 12px">Chaque semaine</span><span style="padding:7px 12px;border-radius:8px;background:#fff;color:#151915;font-weight:600;box-shadow:0 1px 2px rgb(32 36 32 / 0.08)">Chaque mois</span></div>
               <span class="meta">Le 10 de chaque mois</span></div>
-            <div style="display:flex;flex-direction:column;gap:8px"><span style="font-size:13px;font-weight:600;color:#294237">Pour la réaliser</span>
-              <div style="display:flex;align-items:center;gap:10px;min-height:44px;padding:0 12px;border-radius:10px;background:#e7ede8;color:#294237;font-size:14px;font-weight:500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2zM22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg>Outil « Navette » lié</div></div>
+            <div style="display:flex;flex-direction:column;gap:8px"><span style="font-size:14px;font-weight:600;color:#294237">Pour la réaliser</span>
+              <div style="display:flex;align-items:center;gap:10px;min-height:44px;padding:0 12px;border-radius:10px;background:#dde7df;color:#294237;font-size:14px;font-weight:500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2zM22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg>Outil « Navette » lié</div></div>
             <div style="display:flex;justify-content:flex-end"><span style="display:inline-flex;align-items:center;min-height:40px;padding:0 18px;border-radius:999px;background:#294237;color:#fff;font-size:14px;font-weight:500">Créer la routine</span></div>
           </div>
-          <div style="margin:16px 0 0 64px;padding:14px 18px;border-radius:12px;background:#fff;border:1px solid #e7e9e6;display:flex;align-items:center;gap:14px;font-size:14px">
+          <div style="margin:16px 0 0 64px;padding:14px 18px;border-radius:12px;background:#fff;border:1px solid #d6dad5;display:flex;align-items:center;gap:14px;font-size:14px">
             <span class="meta" style="width:64px">Mer. 10</span><span class="c"></span><span style="flex:1">Vérifier la navette comptable</span><span style="color:#294237;font-weight:500">Navette ↗</span>
           </div>
         </div>
@@ -213,63 +234,63 @@ a{color:#202420;text-decoration:none}a:hover{color:#294237}
         <div class="win" style="padding:28px 32px;display:flex;flex-direction:column;gap:20px">
           <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px">
             <div style="display:flex;flex-direction:column"><span style="font-size:19px;font-weight:600">Agenda de l’équipe</span><span class="meta">Pharmacie des Tilleuls · semaine du 11 janvier</span></div>
-            <span style="display:inline-flex;align-items:center;gap:8px;min-height:38px;padding:0 14px;border-radius:999px;border:1px solid #dfe2de;font-size:14px;font-weight:500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M12 14v4m-2-2h4"/></svg>Ajouter à mon agenda</span>
+            <span style="display:inline-flex;align-items:center;gap:8px;min-height:38px;padding:0 14px;border-radius:999px;border:1px solid #c9cfc8;font-size:14px;font-weight:500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M12 14v4m-2-2h4"/></svg>Ajouter à mon agenda</span>
           </div>
-          <div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;font-size:13px">
+          <div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;font-size:14px">
             <span class="meta">Lun. 11</span><span class="meta">Mar. 12</span><span class="meta">Mer. 13</span><span class="meta">Jeu. 14</span><span class="meta">Ven. 15</span>
-            <span style="padding:10px;border-radius:8px;background:#e7ede8;color:#294237;display:flex;flex-direction:column"><span style="font-weight:600">9 h</span>Veille · Claire</span>
-            <span style="padding:10px;border-radius:8px;background:#e7ede8;color:#294237;display:flex;flex-direction:column"><span style="font-weight:600">8 h 30</span>Périmés · Marc</span>
-            <span style="padding:10px;border-radius:8px;background:#e7ede8;color:#294237;display:flex;flex-direction:column"><span style="font-weight:600">14 h</span>Promis · Sonia</span>
-            <span style="padding:10px;border-radius:8px;background:#e7ede8;color:#294237;display:flex;flex-direction:column"><span style="font-weight:600">9 h</span>Veille · Claire</span>
-            <span style="padding:10px;border-radius:8px;background:#e7ede8;color:#294237;display:flex;flex-direction:column"><span style="font-weight:600">11 h</span>Navette · Claire</span>
+            <span style="padding:10px;border-radius:8px;background:#dde7df;color:#294237;display:flex;flex-direction:column"><span style="font-weight:600">9 h</span>Veille · Claire</span>
+            <span style="padding:10px;border-radius:8px;background:#dde7df;color:#294237;display:flex;flex-direction:column"><span style="font-weight:600">8 h 30</span>Périmés · Marc</span>
+            <span style="padding:10px;border-radius:8px;background:#dde7df;color:#294237;display:flex;flex-direction:column"><span style="font-weight:600">14 h</span>Promis · Sonia</span>
+            <span style="padding:10px;border-radius:8px;background:#dde7df;color:#294237;display:flex;flex-direction:column"><span style="font-weight:600">9 h</span>Veille · Claire</span>
+            <span style="padding:10px;border-radius:8px;background:#dde7df;color:#294237;display:flex;flex-direction:column"><span style="font-weight:600">11 h</span>Navette · Claire</span>
             <span></span>
-            <span style="padding:10px;border-radius:8px;background:#e7ede8;color:#294237;display:flex;flex-direction:column"><span style="font-weight:600">17 h</span>Réserve · Léo</span>
+            <span style="padding:10px;border-radius:8px;background:#dde7df;color:#294237;display:flex;flex-direction:column"><span style="font-weight:600">17 h</span>Réserve · Léo</span>
             <span></span>
-            <span style="padding:10px;border-radius:8px;background:#e7ede8;color:#294237;display:flex;flex-direction:column"><span style="font-weight:600">14 h</span>Promis · Sonia</span>
+            <span style="padding:10px;border-radius:8px;background:#dde7df;color:#294237;display:flex;flex-direction:column"><span style="font-weight:600">14 h</span>Promis · Sonia</span>
             <span></span>
           </div>
-          <div style="display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;background:#f7f8f6;font-size:14px"><svg class="i" viewBox="0 0 24 24" style="color:#294237" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg><span style="flex:1">Lien d’abonnement personnel : vos rendez-vous et ceux de l’équipe, à jour dans votre calendrier.</span></div>
+          <div style="display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;background:#f1f3f0;font-size:14px"><svg class="i" viewBox="0 0 24 24" style="color:#294237" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg><span style="flex:1">Lien d’abonnement personnel : vos rendez-vous et ceux de l’équipe, à jour dans votre calendrier.</span></div>
         </div>
         <figcaption class="cap">L’agenda des routines de toute l’équipe, et son abonnement depuis un calendrier personnel. Données fictives.</figcaption>
       </figure>
       <div style="flex:1 1 380px;display:flex;flex-direction:column;gap:20px">
         <h4 style="margin:0;font-size:32px;line-height:1.15;font-weight:600;letter-spacing:-0.02em">Toute l’équipe, dans un seul agenda.</h4>
-        <p style="margin:0;color:#4f554f;max-width:460px;font-size:18px">Voyez les routines de chacun, jour par jour. Ajoutez l’agenda à votre calendrier personnel : les rendez-vous s’y mettent à jour d’eux-mêmes.</p>
+        <p style="margin:0;color:#383e38;max-width:460px;font-size:18px">Voyez les routines de chacun, jour par jour. Ajoutez l’agenda à votre calendrier personnel : les rendez-vous s’y mettent à jour d’eux-mêmes.</p>
         <p class="feat">Calendrier du téléphone ou de l’ordinateur · Lien personnel, révocable</p>
       </div>
     </div>
-    <div style="margin-top:80px;padding-top:32px;border-top:1px solid #dfe2de;display:flex;flex-wrap:wrap;gap:24px 56px">
+    <div style="margin-top:80px;padding-top:32px;border-top:1px solid #c9cfc8;display:flex;flex-wrap:wrap;gap:24px 56px">
       <span style="flex:0 0 180px;font-size:14px;font-weight:600;color:#294237">Pour le titulaire</span>
       <div style="flex:1 1 600px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px 40px">
-        <div style="display:flex;flex-direction:column;gap:6px"><strong style="font-size:18px;font-weight:600">Alléger la charge mentale</strong><span style="color:#4f554f;font-size:16px">Les échéances reviennent d’elles-mêmes, au bon moment, à la bonne personne.</span></div>
-        <div style="display:flex;flex-direction:column;gap:6px"><strong style="font-size:18px;font-weight:600">Déléguer sans perdre le fil</strong><span style="color:#4f554f;font-size:16px">Chaque routine a un responsable, sa procédure et ses outils. Vous voyez ce qui est fait.</span></div>
-        <div style="display:flex;flex-direction:column;gap:6px"><strong style="font-size:18px;font-weight:600">Ne plus répéter</strong><span style="color:#4f554f;font-size:16px">Une routine se crée une fois. Les consignes sont écrites, pas redites chaque mois.</span></div>
+        <div style="display:flex;flex-direction:column;gap:6px"><strong style="font-size:18px;font-weight:600">Alléger la charge mentale</strong><span style="color:#383e38;font-size:16px">Les échéances reviennent d’elles-mêmes, au bon moment, à la bonne personne.</span></div>
+        <div style="display:flex;flex-direction:column;gap:6px"><strong style="font-size:18px;font-weight:600">Déléguer sans perdre le fil</strong><span style="color:#383e38;font-size:16px">Chaque routine a un responsable, sa procédure et ses outils. Vous voyez ce qui est fait.</span></div>
+        <div style="display:flex;flex-direction:column;gap:6px"><strong style="font-size:18px;font-weight:600">Ne plus répéter</strong><span style="color:#383e38;font-size:16px">Une routine se crée une fois. Les consignes sont écrites, pas redites chaque mois.</span></div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- Espace 2 · Soins -->
-<section id="soins" style="background:#f7f8f6;padding:160px 0">
+<section id="soins" style="background:#f1f3f0;padding:160px 0">
   <div style="max-width:1200px;margin:0 auto;padding:0 40px">
-    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:20px 24px;padding-bottom:36px;margin-bottom:72px;border-bottom:1px solid #dfe2de">
-      <span aria-hidden="true" style="width:64px;height:64px;border-radius:18px;background:#e7ede8;color:#294237;display:flex;align-items:center;justify-content:center;flex-shrink:0"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7z"/></svg></span>
+    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:20px 24px;padding-bottom:36px;margin-bottom:72px;border-bottom:1px solid #c9cfc8">
+      <span aria-hidden="true" style="width:64px;height:64px;border-radius:18px;background:#dde7df;color:#294237;display:flex;align-items:center;justify-content:center;flex-shrink:0"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7z"/></svg></span>
       <div style="display:flex;flex-direction:column;gap:2px"><span class="meta" style="font-size:14px">Espace 2 sur 3</span><h3 style="margin:0;font-size:60px;line-height:1.05;font-weight:600;letter-spacing:-0.035em">Soins</h3></div>
-      <span style="margin-left:auto;max-width:380px;text-align:right;font-size:15px;color:#4f554f">Chat métier · Livres et procédures · Recommandations · Veille · Ressources scientifiques · Entretiens</span>
+      <span style="margin-left:auto;max-width:380px;text-align:right;font-size:15px;color:#383e38">Chat métier · Livres et procédures · Recommandations · Veille · Ressources scientifiques · Entretiens</span>
     </div>
     <div style="display:flex;flex-wrap:wrap-reverse;align-items:center;gap:80px">
       <figure style="flex:1.3 1 520px;margin:0">
         <div class="win" style="display:flex;flex-wrap:wrap">
           <div style="flex:999 1 340px;min-width:0;padding:32px;display:flex;flex-direction:column;gap:18px">
-            <p style="margin:0;align-self:flex-end;max-width:80%;padding:12px 16px;border-radius:14px;background:#f7f8f6;font-size:15px">Comment accompagner une patiente qui débute un allaitement ?</p>
-            <div style="display:flex;flex-direction:column;gap:10px;font-size:15px;color:#353a35">
+            <p style="margin:0;align-self:flex-end;max-width:80%;padding:12px 16px;border-radius:14px;background:#f1f3f0;font-size:15px">Comment accompagner une patiente qui débute un allaitement ?</p>
+            <div style="display:flex;flex-direction:column;gap:10px;font-size:15px;color:#262b26">
               <span>Au comptoir, trois choses aident le plus : rassurer sur le rythme, repérer ce qui doit faire consulter, vérifier chaque médicament.</span>
-              <span style="font-weight:600;color:#202420">Savoir quand orienter</span>
-              <span>Douleur qui persiste, sein rouge et chaud, fièvre : orienter vers la sage-femme ou le médecin. <span style="display:inline-flex;min-width:18px;height:18px;padding:0 4px;border-radius:5px;background:#e7ede8;color:#294237;font-size:11px;font-weight:600;align-items:center;justify-content:center">1</span></span>
+              <span style="font-weight:600;color:#151915">Savoir quand orienter</span>
+              <span>Douleur qui persiste, sein rouge et chaud, fièvre : orienter vers la sage-femme ou le médecin. <span style="display:inline-flex;min-width:18px;height:18px;padding:0 4px;border-radius:5px;background:#dde7df;color:#294237;font-size:11px;font-weight:600;align-items:center;justify-content:center">1</span></span>
             </div>
-            <span style="align-self:flex-start;display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 12px;border-radius:10px;background:#f7f8f6;font-size:13px">Enregistrer comme procédure de l’officine</span>
+            <span style="align-self:flex-start;display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 12px;border-radius:10px;background:#f1f3f0;font-size:14px">Enregistrer comme procédure de l’officine</span>
           </div>
-          <aside style="flex:1 1 200px;background:#f7f8f6;padding:28px 22px;display:flex;flex-direction:column;gap:14px;font-size:13px">
+          <aside style="flex:1 1 200px;background:#f1f3f0;padding:28px 22px;display:flex;flex-direction:column;gap:14px;font-size:14px">
             <span style="font-weight:600;color:#294237">Sources</span>
             <span style="display:flex;flex-direction:column"><span>Fiche « Allaitement »</span><span class="meta">Votre officine</span></span>
             <span style="display:flex;flex-direction:column"><span>Médicaments et allaitement</span><span class="meta">Ressource externe</span></span>
@@ -280,44 +301,44 @@ a{color:#202420;text-decoration:none}a:hover{color:#294237}
       </figure>
       <div style="flex:1 1 380px;display:flex;flex-direction:column;gap:20px">
         <h4 style="margin:0;font-size:38px;line-height:1.12;font-weight:600;letter-spacing:-0.02em">Les bonnes connaissances, au bon moment.</h4>
-        <p style="margin:0;color:#4f554f;max-width:460px;font-size:18px">Retrouvez les recommandations utiles, approfondissez vos connaissances et accédez aux ressources qui vous accompagnent dans votre pratique quotidienne.</p>
+        <p style="margin:0;color:#383e38;max-width:460px;font-size:18px">Retrouvez les recommandations utiles, approfondissez vos connaissances et accédez aux ressources qui vous accompagnent dans votre pratique quotidienne.</p>
       </div>
     </div>
     <!-- Soins · livres et procédures -->
     <div style="margin-top:120px;display:flex;flex-wrap:wrap;align-items:center;gap:80px">
       <div style="flex:1 1 380px;display:flex;flex-direction:column;gap:20px">
         <h4 style="margin:0;font-size:32px;line-height:1.15;font-weight:600;letter-spacing:-0.02em">Votre documentation, enfin au même endroit.</h4>
-        <p style="margin:0;color:#4f554f;max-width:460px;font-size:18px">Créez vos livres : procédures, fiches, consignes. Enrichissez-les de textes, d’images, de PDF et de vidéos. Une page devient une procédure, pour vous ou pour toute l’officine.</p>
+        <p style="margin:0;color:#383e38;max-width:460px;font-size:18px">Créez vos livres : procédures, fiches, consignes. Enrichissez-les de textes, d’images, de PDF et de vidéos. Une page devient une procédure, pour vous ou pour toute l’officine.</p>
         <p class="feat">Livres · Chapitres · Vidéos · PDF · Procédures pour moi ou pour l’officine</p>
       </div>
       <figure style="flex:1.3 1 520px;margin:0">
         <div class="win" style="display:flex;flex-wrap:wrap">
-          <aside style="flex:1 1 190px;background:#f7f8f6;padding:24px 18px;display:flex;flex-direction:column;gap:4px;font-size:14px">
+          <aside style="flex:1 1 190px;background:#f1f3f0;padding:24px 18px;display:flex;flex-direction:column;gap:4px;font-size:14px">
             <span style="font-weight:600;padding:0 8px 10px">Livre · Qualité à l’officine</span>
-            <span style="padding:8px;border-radius:8px;color:#4f554f">1. Accueil d’un nouveau collaborateur</span>
+            <span style="padding:8px;border-radius:8px;color:#383e38">1. Accueil d’un nouveau collaborateur</span>
             <span style="padding:8px;border-radius:8px;background:#fff;font-weight:600;box-shadow:0 1px 2px rgb(32 36 32 / 0.06)">2. Réception des commandes</span>
-            <span style="padding:8px;border-radius:8px;color:#4f554f">3. Chaîne du froid</span>
-            <span style="padding:8px;border-radius:8px;color:#4f554f">4. Périmés et retours</span>
+            <span style="padding:8px;border-radius:8px;color:#383e38">3. Chaîne du froid</span>
+            <span style="padding:8px;border-radius:8px;color:#383e38">4. Périmés et retours</span>
           </aside>
           <div style="flex:999 1 320px;min-width:0;padding:28px;display:flex;flex-direction:column;gap:16px">
-            <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px"><span style="font-size:20px;font-weight:600;letter-spacing:-0.01em">Réception des commandes</span><span style="display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:0 12px;border-radius:999px;background:#e7ede8;color:#294237;font-size:13px;font-weight:500;white-space:nowrap">Procédure · officine</span></div>
+            <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px"><span style="font-size:20px;font-weight:600;letter-spacing:-0.01em">Réception des commandes</span><span style="display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:0 12px;border-radius:999px;background:#dde7df;color:#294237;font-size:14px;font-weight:500;white-space:nowrap">Procédure · officine</span></div>
             <div style="position:relative;aspect-ratio:16 / 8;border-radius:12px;background:#e9ece8;display:flex;align-items:center;justify-content:center">
               <span aria-hidden="true" style="width:52px;height:52px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 6px rgb(32 36 32 / 0.12)"><svg viewBox="0 0 24 24" width="20" height="20" fill="#294237"><path d="M8 5v14l11-7z"/></svg></span>
-              <span style="position:absolute;left:12px;bottom:10px;font-size:12px;color:#454b45">Vidéo · ranger une livraison, 1 min 40</span>
+              <span style="position:absolute;left:12px;bottom:10px;font-size:13px;color:#323732">Vidéo · ranger une livraison, 1 min 40</span>
             </div>
-            <span style="font-size:15px;color:#353a35">Contrôler le bon de livraison, ranger le froid en premier, signaler tout écart avant 11 h.</span>
+            <span style="font-size:15px;color:#262b26">Contrôler le bon de livraison, ranger le froid en premier, signaler tout écart avant 11 h.</span>
             <span class="meta">PDF joint · Bon de livraison annoté</span>
           </div>
         </div>
         <figcaption class="cap">Un livre de l’officine : chapitres, vidéo, texte et PDF, marqué comme procédure. Contenu d’exemple.</figcaption>
       </figure>
     </div>
-    <div style="margin-top:80px;padding-top:32px;border-top:1px solid #dfe2de;display:flex;flex-wrap:wrap;gap:24px 56px">
+    <div style="margin-top:80px;padding-top:32px;border-top:1px solid #c9cfc8;display:flex;flex-wrap:wrap;gap:24px 56px">
       <span style="flex:0 0 180px;font-size:14px;font-weight:600;color:#294237">Pour le titulaire</span>
       <div style="flex:1 1 600px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px 40px">
-        <div style="display:flex;flex-direction:column;gap:6px"><strong style="font-size:18px;font-weight:600">Répondre plus vite au comptoir</strong><span style="color:#4f554f;font-size:16px">Une réponse claire, avec ses sources, plutôt qu’une recherche dans plusieurs sites.</span></div>
-        <div style="display:flex;flex-direction:column;gap:6px"><strong style="font-size:18px;font-weight:600">Partager ce que vous savez</strong><span style="color:#4f554f;font-size:16px">Une bonne réponse devient une procédure de l’officine, lisible par toute l’équipe.</span></div>
-        <div style="display:flex;flex-direction:column;gap:6px"><strong style="font-size:18px;font-weight:600">Faire monter l’équipe</strong><span style="color:#4f554f;font-size:16px">Protocoles, veille et entretiens guidés : chacun s’appuie sur les mêmes repères.</span></div>
+        <div style="display:flex;flex-direction:column;gap:6px"><strong style="font-size:18px;font-weight:600">Répondre plus vite au comptoir</strong><span style="color:#383e38;font-size:16px">Une réponse claire, avec ses sources, plutôt qu’une recherche dans plusieurs sites.</span></div>
+        <div style="display:flex;flex-direction:column;gap:6px"><strong style="font-size:18px;font-weight:600">Partager ce que vous savez</strong><span style="color:#383e38;font-size:16px">Une bonne réponse devient une procédure de l’officine, lisible par toute l’équipe.</span></div>
+        <div style="display:flex;flex-direction:column;gap:6px"><strong style="font-size:18px;font-weight:600">Faire monter l’équipe</strong><span style="color:#383e38;font-size:16px">Protocoles, veille et entretiens guidés : chacun s’appuie sur les mêmes repères.</span></div>
       </div>
     </div>
   </div>
@@ -326,14 +347,14 @@ a{color:#202420;text-decoration:none}a:hover{color:#294237}
 <!-- Espace 3 · Ressources humaines -->
 <section id="rh" style="padding:160px 0">
   <div style="max-width:1200px;margin:0 auto;padding:0 40px">
-    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:20px 24px;padding-bottom:36px;margin-bottom:72px;border-bottom:1px solid #dfe2de">
-      <span aria-hidden="true" style="width:64px;height:64px;border-radius:18px;background:#e7ede8;color:#294237;display:flex;align-items:center;justify-content:center;flex-shrink:0"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/><circle cx="9" cy="7" r="4"/></svg></span>
+    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:20px 24px;padding-bottom:36px;margin-bottom:72px;border-bottom:1px solid #c9cfc8">
+      <span aria-hidden="true" style="width:64px;height:64px;border-radius:18px;background:#dde7df;color:#294237;display:flex;align-items:center;justify-content:center;flex-shrink:0"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/><circle cx="9" cy="7" r="4"/></svg></span>
       <div style="display:flex;flex-direction:column;gap:2px"><span class="meta" style="font-size:14px">Espace 3 sur 3</span><h3 style="margin:0;font-size:60px;line-height:1.05;font-weight:600;letter-spacing:-0.035em">Ressources humaines</h3></div>
-      <span style="margin-left:auto;max-width:380px;text-align:right;font-size:15px;color:#4f554f">Fiches collaborateurs · Plannings · Semaines types · Absences · Navette</span>
+      <span style="margin-left:auto;max-width:380px;text-align:right;font-size:15px;color:#383e38">Fiches collaborateurs · Plannings · Semaines types · Absences · Navette</span>
     </div>
     <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px 80px">
       <h4 style="margin:0;max-width:620px;font-size:38px;line-height:1.12;font-weight:600;letter-spacing:-0.02em">Moins d’administratif. Plus de temps pour votre équipe.</h4>
-      <p style="margin:0;color:#4f554f;max-width:440px;font-size:18px">Centralisez les informations de vos collaborateurs, simplifiez la gestion quotidienne et retrouvez les éléments utiles au bon moment.</p>
+      <p style="margin:0;color:#383e38;max-width:440px;font-size:18px">Centralisez les informations de vos collaborateurs, simplifiez la gestion quotidienne et retrouvez les éléments utiles au bon moment.</p>
     </div>
       <figure style="margin:56px 0 0">
         <div class="win" style="padding:28px 32px">
@@ -342,51 +363,51 @@ a{color:#202420;text-decoration:none}a:hover{color:#294237}
             <span style="display:inline-flex;align-items:center;gap:10px;min-height:40px;padding:0 16px;border-radius:999px;background:#294237;color:#fff;font-size:14px;font-weight:500">Appliquer aux semaines 3 à 8</span>
           </div>
           <div style="margin-top:24px;overflow-x:auto">
-            <div style="min-width:760px;display:grid;grid-template-columns:140px repeat(6,minmax(0,1fr));gap:6px;font-size:13px">
+            <div style="min-width:760px;display:grid;grid-template-columns:140px repeat(6,minmax(0,1fr));gap:6px;font-size:14px">
               <span></span><span class="meta">Lundi</span><span class="meta">Mardi</span><span class="meta">Mercredi</span><span class="meta">Jeudi</span><span class="meta">Vendredi</span><span class="meta">Samedi</span>
-              <span style="padding:10px 0;font-weight:500">Claire</span><span style="padding:10px;border-radius:8px;background:#e7ede8;color:#294237">8 h 30 – 13 h</span><span style="padding:10px;border-radius:8px;background:#e7ede8;color:#294237">8 h 30 – 19 h</span><span></span><span style="padding:10px;border-radius:8px;background:#e7ede8;color:#294237">14 h – 19 h 30</span><span style="padding:10px;border-radius:8px;background:#e7ede8;color:#294237">8 h 30 – 19 h</span><span style="padding:10px;border-radius:8px;background:#e7ede8;color:#294237">9 h – 12 h 30</span>
-              <span style="padding:10px 0;font-weight:500">Marc</span><span style="padding:10px;border-radius:8px;background:#e7ede8;color:#294237">14 h – 19 h 30</span><span></span><span style="padding:10px;border-radius:8px;background:#e7ede8;color:#294237">8 h 30 – 19 h</span><span style="padding:10px;border-radius:8px;background:#e7ede8;color:#294237">8 h 30 – 13 h</span><span style="padding:10px;border-radius:8px;background:#e7ede8;color:#294237">14 h – 19 h 30</span><span></span>
-              <span style="padding:10px 0;font-weight:500">Sonia</span><span style="padding:10px;border-radius:8px;background:#e7ede8;color:#294237">8 h 30 – 19 h</span><span style="padding:10px;border-radius:8px;background:#e7ede8;color:#294237">8 h 30 – 13 h</span><span style="padding:10px;border-radius:8px;background:#e7ede8;color:#294237">8 h 30 – 19 h</span><span></span><span style="padding:10px;border-radius:8px;background:#e7ede8;color:#294237">8 h 30 – 13 h</span><span style="padding:10px;border-radius:8px;background:#e7ede8;color:#294237">9 h – 19 h</span>
-              <span style="padding:10px 0;font-weight:500">Léo</span><span></span><span style="padding:10px;border-radius:8px;background:#e7ede8;color:#294237">14 h – 19 h 30</span><span style="padding:10px;border-radius:8px;background:#e7ede8;color:#294237">8 h 30 – 13 h</span><span style="padding:10px;border-radius:8px;background:#e7ede8;color:#294237">8 h 30 – 19 h</span><span style="padding:10px;border-radius:8px;background:#e7ede8;color:#294237">8 h 30 – 13 h</span><span style="padding:10px;border-radius:8px;background:#e7ede8;color:#294237">14 h – 19 h</span>
+              <span style="padding:10px 0;font-weight:500">Claire</span><span style="padding:10px;border-radius:8px;background:#dde7df;color:#294237">8 h 30 – 13 h</span><span style="padding:10px;border-radius:8px;background:#dde7df;color:#294237">8 h 30 – 19 h</span><span></span><span style="padding:10px;border-radius:8px;background:#dde7df;color:#294237">14 h – 19 h 30</span><span style="padding:10px;border-radius:8px;background:#dde7df;color:#294237">8 h 30 – 19 h</span><span style="padding:10px;border-radius:8px;background:#dde7df;color:#294237">9 h – 12 h 30</span>
+              <span style="padding:10px 0;font-weight:500">Marc</span><span style="padding:10px;border-radius:8px;background:#dde7df;color:#294237">14 h – 19 h 30</span><span></span><span style="padding:10px;border-radius:8px;background:#dde7df;color:#294237">8 h 30 – 19 h</span><span style="padding:10px;border-radius:8px;background:#dde7df;color:#294237">8 h 30 – 13 h</span><span style="padding:10px;border-radius:8px;background:#dde7df;color:#294237">14 h – 19 h 30</span><span></span>
+              <span style="padding:10px 0;font-weight:500">Sonia</span><span style="padding:10px;border-radius:8px;background:#dde7df;color:#294237">8 h 30 – 19 h</span><span style="padding:10px;border-radius:8px;background:#dde7df;color:#294237">8 h 30 – 13 h</span><span style="padding:10px;border-radius:8px;background:#dde7df;color:#294237">8 h 30 – 19 h</span><span></span><span style="padding:10px;border-radius:8px;background:#dde7df;color:#294237">8 h 30 – 13 h</span><span style="padding:10px;border-radius:8px;background:#dde7df;color:#294237">9 h – 19 h</span>
+              <span style="padding:10px 0;font-weight:500">Léo</span><span></span><span style="padding:10px;border-radius:8px;background:#dde7df;color:#294237">14 h – 19 h 30</span><span style="padding:10px;border-radius:8px;background:#dde7df;color:#294237">8 h 30 – 13 h</span><span style="padding:10px;border-radius:8px;background:#dde7df;color:#294237">8 h 30 – 19 h</span><span style="padding:10px;border-radius:8px;background:#dde7df;color:#294237">8 h 30 – 13 h</span><span style="padding:10px;border-radius:8px;background:#dde7df;color:#294237">14 h – 19 h</span>
             </div>
           </div>
         </div>
         <figcaption class="cap">Démonstration, 15 s : une semaine type, reproduite sur les semaines suivantes. Équipe fictive.</figcaption>
       </figure>
-    <div style="margin-top:80px;padding-top:32px;border-top:1px solid #dfe2de;display:flex;flex-wrap:wrap;gap:24px 56px">
+    <div style="margin-top:80px;padding-top:32px;border-top:1px solid #c9cfc8;display:flex;flex-wrap:wrap;gap:24px 56px">
       <span style="flex:0 0 180px;font-size:14px;font-weight:600;color:#294237">Pour le titulaire</span>
       <div style="flex:1 1 600px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px 40px">
-        <div style="display:flex;flex-direction:column;gap:6px"><strong style="font-size:18px;font-weight:600">Manager sereinement</strong><span style="color:#4f554f;font-size:16px">Fiches collaborateurs, plannings et absences au même endroit, à jour pour toute l’équipe.</span></div>
-        <div style="display:flex;flex-direction:column;gap:6px"><strong style="font-size:18px;font-weight:600">Ne plus refaire les plannings</strong><span style="color:#4f554f;font-size:16px">Une semaine type, reproduite sur les semaines suivantes, ajustée seulement si besoin.</span></div>
-        <div style="display:flex;flex-direction:column;gap:6px"><strong style="font-size:18px;font-weight:600">Moins de saisie pour la paie</strong><span style="color:#4f554f;font-size:16px">Heures, absences et gardes du mois rassemblées pour la navette du cabinet comptable.</span></div>
+        <div style="display:flex;flex-direction:column;gap:6px"><strong style="font-size:18px;font-weight:600">Manager sereinement</strong><span style="color:#383e38;font-size:16px">Fiches collaborateurs, plannings et absences au même endroit, à jour pour toute l’équipe.</span></div>
+        <div style="display:flex;flex-direction:column;gap:6px"><strong style="font-size:18px;font-weight:600">Ne plus refaire les plannings</strong><span style="color:#383e38;font-size:16px">Une semaine type, reproduite sur les semaines suivantes, ajustée seulement si besoin.</span></div>
+        <div style="display:flex;flex-direction:column;gap:6px"><strong style="font-size:18px;font-weight:600">Moins de saisie pour la paie</strong><span style="color:#383e38;font-size:16px">Heures, absences et gardes du mois rassemblées pour la navette du cabinet comptable.</span></div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- Pour le titulaire : synthèse -->
-<section id="titulaire" style="border-top:1px solid #e7e9e6">
+<section id="titulaire" style="border-top:1px solid #d6dad5">
   <div style="max-width:1200px;margin:0 auto;padding:160px 40px;display:flex;flex-wrap:wrap;gap:64px 96px">
     <div style="flex:1 1 340px;display:flex;flex-direction:column;gap:20px">
       <p class="eye">Pour le titulaire</p>
       <h2 class="h2" style="font-size:44px">Diriger l’officine sans tout porter seul.</h2>
-      <p style="margin:0;color:#4f554f;font-size:18px">Qonti reprend ce qui pèse sur le titulaire : se souvenir, répéter, vérifier, ressaisir. Il reste ce qui compte : décider, accompagner, conseiller.</p>
+      <p style="margin:0;color:#383e38;font-size:18px">Qonti reprend ce qui pèse sur le titulaire : se souvenir, répéter, vérifier, ressaisir. Il reste ce qui compte : décider, accompagner, conseiller.</p>
     </div>
     <dl style="flex:1.6 1 560px;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:40px 56px">
-      <div style="display:flex;flex-direction:column;gap:6px;padding-top:18px;border-top:1px solid #e7e9e6"><dt style="font-size:21px;font-weight:600;letter-spacing:-0.01em;color:#294237">Organiser</dt><dd style="margin:0;color:#4f554f;font-size:16px">Routines, échéances et agenda de toute l’équipe, jusque dans votre calendrier personnel.</dd></div>
-      <div style="display:flex;flex-direction:column;gap:6px;padding-top:18px;border-top:1px solid #e7e9e6"><dt style="font-size:21px;font-weight:600;letter-spacing:-0.01em;color:#294237">Alléger la charge mentale</dt><dd style="margin:0;color:#4f554f;font-size:16px">Ce qui doit être fait revient au bon moment, sans y penser.</dd></div>
-      <div style="display:flex;flex-direction:column;gap:6px;padding-top:18px;border-top:1px solid #e7e9e6"><dt style="font-size:21px;font-weight:600;letter-spacing:-0.01em;color:#294237">Déléguer</dt><dd style="margin:0;color:#4f554f;font-size:16px">Confier une tâche avec sa procédure et ses outils, puis voir qu’elle est faite.</dd></div>
-      <div style="display:flex;flex-direction:column;gap:6px;padding-top:18px;border-top:1px solid #e7e9e6"><dt style="font-size:21px;font-weight:600;letter-spacing:-0.01em;color:#294237">Ne plus répéter</dt><dd style="margin:0;color:#4f554f;font-size:16px">Une routine, une semaine type, une consigne : écrites une fois, réutilisées.</dd></div>
-      <div style="display:flex;flex-direction:column;gap:6px;padding-top:18px;border-top:1px solid #e7e9e6"><dt style="font-size:21px;font-weight:600;letter-spacing:-0.01em;color:#294237">Partager</dt><dd style="margin:0;color:#4f554f;font-size:16px">Livres, procédures et vidéos de l’officine, disponibles au comptoir pour toute l’équipe.</dd></div>
-      <div style="display:flex;flex-direction:column;gap:6px;padding-top:18px;border-top:1px solid #e7e9e6"><dt style="font-size:21px;font-weight:600;letter-spacing:-0.01em;color:#294237">Manager</dt><dd style="margin:0;color:#4f554f;font-size:16px">Fiches collaborateurs, plannings et absences pour suivre et accompagner chacun.</dd></div>
-      <div style="display:flex;flex-direction:column;gap:6px;padding-top:18px;border-top:1px solid #e7e9e6"><dt style="font-size:21px;font-weight:600;letter-spacing:-0.01em;color:#294237">Gérer les RH</dt><dd style="margin:0;color:#4f554f;font-size:16px">Absences, semaines types et navette prête pour le cabinet comptable.</dd></div>
-      <div style="display:flex;flex-direction:column;gap:6px;padding-top:18px;border-top:1px solid #e7e9e6"><dt style="font-size:21px;font-weight:600;letter-spacing:-0.01em;color:#294237">Gagner du temps</dt><dd style="margin:0;color:#4f554f;font-size:16px">Moins de recherches, de ressaisies et de relances : plus de temps au comptoir.</dd></div>
+      <div style="display:flex;flex-direction:column;gap:6px;padding-top:18px;border-top:1px solid #d6dad5"><dt style="font-size:21px;font-weight:600;letter-spacing:-0.01em;color:#294237">Organiser</dt><dd style="margin:0;color:#383e38;font-size:16px">Routines, échéances et agenda de toute l’équipe, jusque dans votre calendrier personnel.</dd></div>
+      <div style="display:flex;flex-direction:column;gap:6px;padding-top:18px;border-top:1px solid #d6dad5"><dt style="font-size:21px;font-weight:600;letter-spacing:-0.01em;color:#294237">Alléger la charge mentale</dt><dd style="margin:0;color:#383e38;font-size:16px">Ce qui doit être fait revient au bon moment, sans y penser.</dd></div>
+      <div style="display:flex;flex-direction:column;gap:6px;padding-top:18px;border-top:1px solid #d6dad5"><dt style="font-size:21px;font-weight:600;letter-spacing:-0.01em;color:#294237">Déléguer</dt><dd style="margin:0;color:#383e38;font-size:16px">Confier une tâche avec sa procédure et ses outils, puis voir qu’elle est faite.</dd></div>
+      <div style="display:flex;flex-direction:column;gap:6px;padding-top:18px;border-top:1px solid #d6dad5"><dt style="font-size:21px;font-weight:600;letter-spacing:-0.01em;color:#294237">Ne plus répéter</dt><dd style="margin:0;color:#383e38;font-size:16px">Une routine, une semaine type, une consigne : écrites une fois, réutilisées.</dd></div>
+      <div style="display:flex;flex-direction:column;gap:6px;padding-top:18px;border-top:1px solid #d6dad5"><dt style="font-size:21px;font-weight:600;letter-spacing:-0.01em;color:#294237">Partager</dt><dd style="margin:0;color:#383e38;font-size:16px">Livres, procédures et vidéos de l’officine, disponibles au comptoir pour toute l’équipe.</dd></div>
+      <div style="display:flex;flex-direction:column;gap:6px;padding-top:18px;border-top:1px solid #d6dad5"><dt style="font-size:21px;font-weight:600;letter-spacing:-0.01em;color:#294237">Manager</dt><dd style="margin:0;color:#383e38;font-size:16px">Fiches collaborateurs, plannings et absences pour suivre et accompagner chacun.</dd></div>
+      <div style="display:flex;flex-direction:column;gap:6px;padding-top:18px;border-top:1px solid #d6dad5"><dt style="font-size:21px;font-weight:600;letter-spacing:-0.01em;color:#294237">Gérer les RH</dt><dd style="margin:0;color:#383e38;font-size:16px">Absences, semaines types et navette prête pour le cabinet comptable.</dd></div>
+      <div style="display:flex;flex-direction:column;gap:6px;padding-top:18px;border-top:1px solid #d6dad5"><dt style="font-size:21px;font-weight:600;letter-spacing:-0.01em;color:#294237">Gagner du temps</dt><dd style="margin:0;color:#383e38;font-size:16px">Moins de recherches, de ressaisies et de relances : plus de temps au comptoir.</dd></div>
     </dl>
   </div>
 </section>
 
 <!-- 5 · QONTI BACK -->
-<section id="equipes" style="background:#f7f8f6">
+<section id="equipes" style="background:#f1f3f0">
   <div style="max-width:1200px;margin:0 auto;padding:140px 40px">
     <div style="max-width:720px;margin:0 auto;text-align:center;display:flex;flex-direction:column;align-items:center;gap:22px">
       <p class="eye">Qonti Back</p>
@@ -399,16 +420,16 @@ a{color:#202420;text-decoration:none}a:hover{color:#294237}
           <span class="meta">Qonti One · titulaire</span>
           <span style="font-size:20px;font-weight:600;letter-spacing:-0.01em">Vaccination antigrippale</span>
           <span class="meta">Protocole interne · version 4</span>
-          <div style="display:flex;flex-direction:column;gap:8px;font-size:14px;color:#353a35"><span>Avant : vérifier le public concerné, rechercher les contre-indications.</span><span>Après : 15 minutes de surveillance, tracer l’acte.</span></div>
-          <div style="margin-top:6px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;border-top:1px solid #e7e9e6"><span style="font-size:14px">Pour l’officine</span><span style="display:inline-flex;align-items:center;min-height:38px;padding:0 16px;border-radius:999px;background:#294237;color:#fff;font-size:14px;font-weight:500">Partager avec l’équipe</span></div>
+          <div style="display:flex;flex-direction:column;gap:8px;font-size:14px;color:#262b26"><span>Avant : vérifier le public concerné, rechercher les contre-indications.</span><span>Après : 15 minutes de surveillance, tracer l’acte.</span></div>
+          <div style="margin-top:6px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;border-top:1px solid #d6dad5"><span style="font-size:14px">Pour l’officine</span><span style="display:inline-flex;align-items:center;min-height:38px;padding:0 16px;border-radius:999px;background:#294237;color:#fff;font-size:14px;font-weight:500">Partager avec l’équipe</span></div>
         </div>
         <svg viewBox="0 0 48 24" width="48" height="24" fill="none" stroke="#294237" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h38m-8-8 8 8-8 8"/></svg>
         <div class="win" style="flex:1 1 360px;max-width:460px;padding:28px;display:flex;flex-direction:column;gap:14px">
           <span class="meta">Qonti Back · poste du comptoir</span>
-          <div style="display:flex;gap:6px;font-size:13px"><span style="padding:6px 12px;border-radius:999px;color:#4f554f">Agenda</span><span style="padding:6px 12px;border-radius:999px;background:#e7ede8;color:#294237;font-weight:600">Procédures</span><span style="padding:6px 12px;border-radius:999px;color:#4f554f">Ressources</span></div>
+          <div style="display:flex;gap:6px;font-size:14px"><span style="padding:6px 12px;border-radius:999px;color:#383e38">Agenda</span><span style="padding:6px 12px;border-radius:999px;background:#dde7df;color:#294237;font-weight:600">Procédures</span><span style="padding:6px 12px;border-radius:999px;color:#383e38">Ressources</span></div>
           <div style="display:flex;flex-direction:column">
-            <div style="display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #eef0ed;font-size:15px"><span style="font-weight:500">Vaccination antigrippale</span><span class="meta">Mis à jour aujourd’hui</span></div>
-            <div style="display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #eef0ed;font-size:15px"><span>Cystite simple</span><span class="meta">Novembre</span></div>
+            <div style="display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #e1e4e0;font-size:15px"><span style="font-weight:500">Vaccination antigrippale</span><span class="meta">Mis à jour aujourd’hui</span></div>
+            <div style="display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #e1e4e0;font-size:15px"><span>Cystite simple</span><span class="meta">Novembre</span></div>
             <div style="display:flex;justify-content:space-between;gap:12px;padding:12px 0;font-size:15px"><span>Réception des commandes</span><span class="meta">Octobre</span></div>
           </div>
         </div>
@@ -416,12 +437,12 @@ a{color:#202420;text-decoration:none}a:hover{color:#294237}
       <figcaption class="cap" style="text-align:center">Démonstration, 15 s : un protocole actualisé dans Qonti One, aussitôt disponible au comptoir dans Qonti Back.</figcaption>
     </figure>
     <div style="margin-top:96px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:40px 56px">
-      <div class="rule" style="padding-top:20px;display:flex;flex-direction:column;gap:6px"><strong style="font-weight:600">Retrouver les procédures</strong><span style="color:#4f554f;font-size:16px">Celles que le titulaire a choisies pour l’officine, au même endroit.</span></div>
-      <div class="rule" style="padding-top:20px;display:flex;flex-direction:column;gap:6px"><strong style="font-weight:600">Consulter les ressources partagées</strong><span style="color:#4f554f;font-size:16px">Protocoles, fiches et ressources de l’équipe, lisibles au comptoir.</span></div>
-      <div class="rule" style="padding-top:20px;display:flex;flex-direction:column;gap:6px"><strong style="font-weight:600">Suivre l’organisation collective</strong><span style="color:#4f554f;font-size:16px">L’agenda de l’officine et les routines de chacun.</span></div>
-      <div class="rule" style="padding-top:20px;display:flex;flex-direction:column;gap:6px"><strong style="font-weight:600">Poser une question</strong><span style="color:#4f554f;font-size:16px">L’assistant répond en s’appuyant sur les ressources de l’officine.</span></div>
-      <div class="rule" style="padding-top:20px;display:flex;flex-direction:column;gap:6px"><strong style="font-weight:600">Mener un entretien</strong><span style="color:#4f554f;font-size:16px">Des entretiens pharmaceutiques guidés, sur le poste partagé.</span></div>
-      <div class="rule" style="padding-top:20px;display:flex;flex-direction:column;gap:6px"><strong style="font-weight:600">Transmettre</strong><span style="color:#4f554f;font-size:16px">Ce qu’une personne sait devient la pratique de toute l’équipe.</span></div>
+      <div class="rule" style="padding-top:20px;display:flex;flex-direction:column;gap:6px"><strong style="font-weight:600">Retrouver les procédures</strong><span style="color:#383e38;font-size:16px">Celles que le titulaire a choisies pour l’officine, au même endroit.</span></div>
+      <div class="rule" style="padding-top:20px;display:flex;flex-direction:column;gap:6px"><strong style="font-weight:600">Consulter les ressources partagées</strong><span style="color:#383e38;font-size:16px">Protocoles, fiches et ressources de l’équipe, lisibles au comptoir.</span></div>
+      <div class="rule" style="padding-top:20px;display:flex;flex-direction:column;gap:6px"><strong style="font-weight:600">Suivre l’organisation collective</strong><span style="color:#383e38;font-size:16px">L’agenda de l’officine et les routines de chacun.</span></div>
+      <div class="rule" style="padding-top:20px;display:flex;flex-direction:column;gap:6px"><strong style="font-weight:600">Poser une question</strong><span style="color:#383e38;font-size:16px">L’assistant répond en s’appuyant sur les ressources de l’officine.</span></div>
+      <div class="rule" style="padding-top:20px;display:flex;flex-direction:column;gap:6px"><strong style="font-weight:600">Mener un entretien</strong><span style="color:#383e38;font-size:16px">Des entretiens pharmaceutiques guidés, sur le poste partagé.</span></div>
+      <div class="rule" style="padding-top:20px;display:flex;flex-direction:column;gap:6px"><strong style="font-weight:600">Transmettre</strong><span style="color:#383e38;font-size:16px">Ce qu’une personne sait devient la pratique de toute l’équipe.</span></div>
     </div>
   </div>
 </section>
@@ -430,19 +451,19 @@ a{color:#202420;text-decoration:none}a:hover{color:#294237}
 <section style="max-width:1200px;margin:0 auto;padding:180px 40px 0;display:flex;flex-wrap:wrap;align-items:center;gap:80px">
   <div style="flex:1 1 380px;display:flex;flex-direction:column;gap:20px">
     <h2 class="h2" style="font-size:42px">Les bons outils, à portée de main.</h2>
-    <p style="margin:0;color:#4f554f;max-width:460px;font-size:18px">Chaque officine est différente. Composez votre environnement de travail avec les ressources et les outils qui correspondent à vos besoins.</p>
+    <p style="margin:0;color:#383e38;max-width:460px;font-size:18px">Chaque officine est différente. Composez votre environnement de travail avec les ressources et les outils qui correspondent à vos besoins.</p>
   </div>
   <figure style="flex:1.2 1 500px;margin:0">
     <div class="win" style="padding:28px 32px;display:flex;flex-direction:column;gap:22px">
       <div style="display:flex;flex-direction:column">
-        <span style="font-size:13px;font-weight:600;color:#294237;margin-bottom:4px">Développés par Qonti</span>
-        <div style="display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid #eef0ed"><span style="flex:1;display:flex;flex-direction:column"><span style="font-weight:500">Entretiens pharmaceutiques</span><span class="meta">Trames guidées, synthèse</span></span><span class="meta">Dans vos outils</span></div>
-        <div style="display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid #eef0ed"><span style="flex:1;display:flex;flex-direction:column"><span style="font-weight:500">Calcul des remises</span><span class="meta">Remise due, versée, écart</span></span><span style="display:inline-flex;align-items:center;min-height:34px;padding:0 14px;border-radius:999px;background:#294237;color:#fff;font-size:13px">Ajouté</span></div>
-        <div style="display:flex;align-items:center;gap:14px;padding:12px 0"><span style="flex:1;display:flex;flex-direction:column"><span style="font-weight:500">Navette comptable</span><span class="meta">Heures, absences et gardes du mois</span></span><span style="display:inline-flex;align-items:center;min-height:34px;padding:0 14px;border-radius:999px;border:1px solid #dfe2de;font-size:13px">Ajouter</span></div>
+        <span style="font-size:14px;font-weight:600;color:#294237;margin-bottom:4px">Développés par Qonti</span>
+        <div style="display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid #e1e4e0"><span style="flex:1;display:flex;flex-direction:column"><span style="font-weight:500">Entretiens pharmaceutiques</span><span class="meta">Trames guidées, synthèse</span></span><span class="meta">Dans vos outils</span></div>
+        <div style="display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid #e1e4e0"><span style="flex:1;display:flex;flex-direction:column"><span style="font-weight:500">Calcul des remises</span><span class="meta">Remise due, versée, écart</span></span><span style="display:inline-flex;align-items:center;min-height:34px;padding:0 14px;border-radius:999px;background:#294237;color:#fff;font-size:14px">Ajouté</span></div>
+        <div style="display:flex;align-items:center;gap:14px;padding:12px 0"><span style="flex:1;display:flex;flex-direction:column"><span style="font-weight:500">Navette comptable</span><span class="meta">Heures, absences et gardes du mois</span></span><span style="display:inline-flex;align-items:center;min-height:34px;padding:0 14px;border-radius:999px;border:1px solid #c9cfc8;font-size:14px">Ajouter</span></div>
       </div>
       <div style="display:flex;flex-direction:column;gap:6px;padding:18px;border-radius:12px;border:1px dashed #cfd4ce">
-        <span style="font-size:13px;font-weight:600;color:#294237">Proposés par des partenaires</span>
-        <span style="font-size:14px;color:#4f554f">Les premiers outils partenaires sont en préparation.</span>
+        <span style="font-size:14px;font-weight:600;color:#294237">Proposés par des partenaires</span>
+        <span style="font-size:14px;color:#383e38">Les premiers outils partenaires sont en préparation.</span>
       </div>
     </div>
     <figcaption class="cap">Démonstration, 10 s : choisir un outil dans le catalogue, l’ajouter à son espace.</figcaption>
@@ -458,28 +479,28 @@ a{color:#202420;text-decoration:none}a:hover{color:#294237}
   </div>
 
   <figure style="margin:80px 0 0">
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0;align-items:stretch;border:1px solid #e7e9e6;border-radius:20px;overflow:hidden">
-      <div style="padding:32px;display:flex;flex-direction:column;gap:10px"><span class="meta">1 · Dans Qonti</span><span style="font-weight:600;font-size:18px">La routine du 5 du mois</span><span style="color:#4f554f;font-size:15px">« Analyser les performances de l’officine » apparaît dans les tâches du titulaire.</span></div>
-      <div style="padding:32px;display:flex;flex-direction:column;gap:10px;background:#f7f8f6;border-left:1px solid #e7e9e6;border-right:1px solid #e7e9e6"><span class="meta">2 · Chez le partenaire</span><span style="font-weight:600;font-size:18px">L’outil de pilotage s’ouvre</span><span style="color:#4f554f;font-size:15px">Depuis la routine, un lien direct vers le tableau de bord du groupement ou un service externe.</span></div>
-      <div style="padding:32px;display:flex;flex-direction:column;gap:10px"><span class="meta">3 · De retour</span><span style="font-weight:600;font-size:18px">La routine est validée</span><span style="color:#4f554f;font-size:15px">L’analyse faite, le titulaire revient à son environnement de travail.</span></div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0;align-items:stretch;border:1px solid #d6dad5;border-radius:20px;overflow:hidden">
+      <div style="padding:32px;display:flex;flex-direction:column;gap:10px"><span class="meta">1 · Dans Qonti</span><span style="font-weight:600;font-size:18px">La routine du 5 du mois</span><span style="color:#383e38;font-size:15px">« Analyser les performances de l’officine » apparaît dans les tâches du titulaire.</span></div>
+      <div style="padding:32px;display:flex;flex-direction:column;gap:10px;background:#f1f3f0;border-left:1px solid #d6dad5;border-right:1px solid #d6dad5"><span class="meta">2 · Chez le partenaire</span><span style="font-weight:600;font-size:18px">L’outil de pilotage s’ouvre</span><span style="color:#383e38;font-size:15px">Depuis la routine, un lien direct vers le tableau de bord du groupement ou un service externe.</span></div>
+      <div style="padding:32px;display:flex;flex-direction:column;gap:10px"><span class="meta">3 · De retour</span><span style="font-weight:600;font-size:18px">La routine est validée</span><span style="color:#383e38;font-size:15px">L’analyse faite, le titulaire revient à son environnement de travail.</span></div>
     </div>
     <figcaption class="cap">Qonti comme point d’entrée du travail, sans être l’outil qui fait tout. Parcours d’exemple.</figcaption>
   </figure>
 
-  <p style="margin:72px 0 0;font-size:15px;color:#4f554f;line-height:1.9">Pour les <strong style="color:#202420;font-weight:600">groupements</strong>, les <strong style="color:#202420;font-weight:600">experts</strong>, les <strong style="color:#202420;font-weight:600">éditeurs de logiciels</strong>, les <strong style="color:#202420;font-weight:600">organismes de formation</strong>, les <strong style="color:#202420;font-weight:600">fournisseurs de données</strong>, les <strong style="color:#202420;font-weight:600">laboratoires</strong> et les <strong style="color:#202420;font-weight:600">services web spécialisés</strong>.</p>
+  <p style="margin:72px 0 0;font-size:15px;color:#383e38;line-height:1.9">Pour les <strong style="color:#151915;font-weight:600">groupements</strong>, les <strong style="color:#151915;font-weight:600">experts</strong>, les <strong style="color:#151915;font-weight:600">éditeurs de logiciels</strong>, les <strong style="color:#151915;font-weight:600">organismes de formation</strong>, les <strong style="color:#151915;font-weight:600">fournisseurs de données</strong>, les <strong style="color:#151915;font-weight:600">laboratoires</strong> et les <strong style="color:#151915;font-weight:600">services web spécialisés</strong>.</p>
 
   <div style="margin-top:48px;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:56px">
     <div class="rule" style="padding-top:24px;display:flex;flex-direction:column;gap:14px">
-      <span style="font-size:13px;font-weight:600;color:#294237">Déjà possible</span>
+      <span style="font-size:14px;font-weight:600;color:#294237">Déjà possible</span>
       <span>Mettre des ressources à disposition des officines, au catalogue Qonti.</span>
       <span>Les partager aux pharmacies de votre réseau et suivre leur diffusion.</span>
       <span>Créer des contenus, gratuits ou payants.</span>
     </div>
     <div class="rule" style="padding-top:24px;display:flex;flex-direction:column;gap:14px">
-      <span style="font-size:13px;font-weight:600;color:#6b716b">À construire ensemble</span>
-      <span style="color:#4f554f">Proposer des procédures et des routines prêtes à l’emploi.</span>
-      <span style="color:#4f554f">Rendre accessibles des tableaux de bord métiers et des formations.</span>
-      <span style="color:#4f554f">Intégrer des services web externes, développer des modules complémentaires.</span>
+      <span style="font-size:14px;font-weight:600;color:#525852">À construire ensemble</span>
+      <span style="color:#383e38">Proposer des procédures et des routines prêtes à l’emploi.</span>
+      <span style="color:#383e38">Rendre accessibles des tableaux de bord métiers et des formations.</span>
+      <span style="color:#383e38">Intégrer des services web externes, développer des modules complémentaires.</span>
     </div>
   </div>
 
@@ -495,26 +516,26 @@ a{color:#202420;text-decoration:none}a:hover{color:#294237}
     <h2 class="h2">Des tarifs simples.</h2>
     <p class="lead">Commencez gratuitement. Les actions qui utilisent l’assistant consomment des crédits ; le reste est illimité.</p>
   </div>
-  <div style="margin-top:64px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));border-top:1px solid #e7e9e6">
+  <div style="margin-top:64px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));border-top:1px solid #d6dad5">
     <div style="padding:36px 40px 0 0;display:flex;flex-direction:column;gap:12px">
       <span style="font-weight:600">Gratuit</span>
       <span style="font-size:44px;font-weight:600;letter-spacing:-0.03em;line-height:1.1">0 €</span>
       <span class="meta" style="font-size:14px">Pour chaque pharmacien et chaque pharmacie</span>
-      <span style="margin-top:12px;color:#4f554f;font-size:16px">Qonti One et Qonti Back. 500 crédits le premier mois, puis 100 par mois.</span>
-      <a href="https://onev2.qonti.fr" class="lnk" style="margin-top:8px">Créer mon espace →</a>
+      <span style="margin-top:12px;color:#383e38;font-size:16px">Qonti One et Qonti Back. 500 crédits le premier mois, puis 100 par mois.</span>
+      <a href="https://p-one.qonti.fr/signup" class="lnk" style="margin-top:8px">Créer mon espace →</a>
     </div>
-    <div style="padding:36px 40px 0;display:flex;flex-direction:column;gap:12px;border-left:1px solid #e7e9e6">
+    <div style="padding:36px 40px 0;display:flex;flex-direction:column;gap:12px;border-left:1px solid #d6dad5">
       <span style="font-weight:600;color:#294237">Assistant</span>
-      <span style="font-size:44px;font-weight:600;letter-spacing:-0.03em;line-height:1.1">39 € <span style="font-size:16px;font-weight:400;color:#6b716b;letter-spacing:0">HT / mois</span></span>
+      <span style="font-size:44px;font-weight:600;letter-spacing:-0.03em;line-height:1.1">39 € <span style="font-size:16px;font-weight:400;color:#525852;letter-spacing:0">HT / mois</span></span>
       <span class="meta" style="font-size:14px">Avec engagement d’un an · 49 € HT sans engagement</span>
-      <span style="margin-top:12px;color:#4f554f;font-size:16px">Pour la pharmacie : 1 000 crédits par mois, entretiens, fonctions RH, remises.</span>
-      <a href="https://onev2.qonti.fr" class="lnk" style="margin-top:8px">Équiper ma pharmacie →</a>
+      <span style="margin-top:12px;color:#383e38;font-size:16px">Pour la pharmacie : 1 000 crédits par mois, entretiens, fonctions RH, remises.</span>
+      <a href="https://p-one.qonti.fr/signup" class="lnk" style="margin-top:8px">Équiper ma pharmacie →</a>
     </div>
-    <div style="padding:36px 0 0 40px;display:flex;flex-direction:column;gap:12px;border-left:1px solid #e7e9e6">
+    <div style="padding:36px 0 0 40px;display:flex;flex-direction:column;gap:12px;border-left:1px solid #d6dad5">
       <span style="font-weight:600">Expert</span>
       <span style="font-size:44px;font-weight:600;letter-spacing:-0.03em;line-height:1.1">Sur mesure</span>
       <span class="meta" style="font-size:14px">Groupements, laboratoires, indépendants</span>
-      <span style="margin-top:12px;color:#4f554f;font-size:16px">Publier au catalogue Qonti et partager aux pharmacies de votre réseau.</span>
+      <span style="margin-top:12px;color:#383e38;font-size:16px">Publier au catalogue Qonti et partager aux pharmacies de votre réseau.</span>
       <a href="mailto:contact@qonti.fr" class="lnk" style="margin-top:8px">Nous contacter →</a>
     </div>
   </div>
@@ -525,16 +546,16 @@ a{color:#202420;text-decoration:none}a:hover{color:#294237}
 <section style="max-width:900px;margin:0 auto;padding:200px 40px 180px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:26px">
   <h2 style="margin:0;font-size:68px;line-height:1.05;font-weight:600;letter-spacing:-0.035em">Moins à gérer.<br>Plus à accomplir.</h2>
   <p class="lead">Retrouvez du temps pour vos patients, votre équipe et vos projets.</p>
-  <a class="btn" href="https://onev2.qonti.fr" style="margin-top:12px">Découvrir Qonti</a>
+  <a class="btn" href="https://p-one.qonti.fr/signup" style="margin-top:12px">Découvrir Qonti</a>
   <p class="meta" style="margin:28px 0 0;font-size:14px">Qonti — Le quotidien de l’officine, en plus simple.</p>
 </section>
 
 <!-- 10 · FOOTER -->
-<footer style="border-top:1px solid #e7e9e6">
+<footer style="border-top:1px solid #d6dad5">
   <div style="max-width:1200px;margin:0 auto;padding:56px 40px 40px;display:flex;flex-wrap:wrap;gap:48px;justify-content:space-between;font-size:14px">
     <div style="flex:1 1 300px;max-width:360px;display:flex;flex-direction:column;gap:10px">
       <span style="font-weight:600;font-size:16px">Qonti</span>
-      <span style="color:#4f554f">L’environnement de travail des pharmaciens et des équipes officinales. Développé par un pharmacien.</span>
+      <span style="color:#383e38">L’environnement de travail des pharmaciens et des équipes officinales. Développé par un pharmacien.</span>
     </div>
     <nav aria-label="Qonti" style="display:flex;flex-direction:column;gap:10px"><span class="meta">Qonti</span><a href="#decouvrir">Découvrir</a><a href="#tarifs">Tarifs</a><a href="#ecosysteme">Partenaires</a></nav>
     <nav aria-label="Contact" style="display:flex;flex-direction:column;gap:10px"><span class="meta">Contact</span><a href="mailto:contact@qonti.fr">contact@qonti.fr</a></nav>
@@ -543,5 +564,10 @@ a{color:#202420;text-decoration:none}a:hover{color:#294237}
   <div style="max-width:1200px;margin:0 auto;padding:0 40px 40px"><span class="meta">© Qonti 2026</span></div>
 </footer>
 </div>
+<script>
+(function(){var d=document.querySelector('.login');if(!d)return;
+document.addEventListener('click',function(e){if(d.open&&!d.contains(e.target))d.open=false});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open){d.open=false;d.querySelector('summary').focus()}});})();
+</script>
 </body>
 </html>
