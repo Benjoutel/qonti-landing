@@ -7,3 +7,23 @@
   command = ""
   # Chemin relatif au dossier de base : "." = le dossier landing-v2 lui-même.
   publish = "."
+
+# Préprod : la page est prête pour le référencement (balises, données structurées),
+# mais ce site de préprod ne doit pas apparaître dans Google.
+# L'en-tête ci-dessous l'en empêche. À RETIRER le jour où ce dossier sert qonti.fr.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+# v2.html (ancienne version) ne doit jamais être indexée.
+[[headers]]
+  for = "/v2.html"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+# Mise en cache longue pour les fichiers fixes.
+[[headers]]
+  for = "/og-image.png"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
