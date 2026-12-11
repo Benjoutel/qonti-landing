@@ -66,6 +66,8 @@ a{color:#151915;text-decoration:none}a:hover{color:#294237}
   section[style*="padding:140px 0"]{padding-top:72px!important;padding-bottom:72px!important}
   #demo{padding-bottom:72px!important}
   .space-card{padding:24px!important}
+  .navette{padding:20px 16px!important}
+  .navette [style*="grid-template-columns:minmax(0,1.25fr)"]{font-size:13px!important;gap:6px!important}
   section[style*="padding:160px 0"]{padding-top:88px!important;padding-bottom:88px!important}
   section[style*="padding:0 0 160px"]{padding-bottom:88px!important}
   section[style*="margin-top:160px"]{margin-top:88px!important}
@@ -466,6 +468,54 @@ a{color:#151915;text-decoration:none}a:hover{color:#294237}
         </div>
         <figcaption class="cap">Démonstration, 15 s : une semaine type, reproduite sur les semaines suivantes. Équipe fictive.</figcaption>
       </figure>
+    <!-- RH · navette comptable -->
+    <div style="margin-top:120px;display:flex;flex-wrap:wrap;align-items:center;gap:80px">
+      <div style="flex:1 1 380px;display:flex;flex-direction:column;gap:20px">
+        <h4 style="margin:0;font-size:32px;line-height:1.15;font-weight:600;letter-spacing:-0.02em">La navette du mois, prête pour le cabinet.</h4>
+        <p style="margin:0;color:#383e38;max-width:460px;font-size:18px">Les heures de chaque salarié sont calculées à partir des plannings et des absences : heures complémentaires et supplémentaires, dimanches, gardes, jours fériés. Vous contrôlez, ajoutez vos observations, puis l’envoyez au comptable.</p>
+        <ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px;font-size:16px;color:#262b26">
+          <li style="display:flex;gap:10px"><span aria-hidden="true" style="color:#a14b14;font-weight:700">✓</span>Un lien sécurisé valable 7 jours, aucune donnée dans l’e-mail</li>
+          <li style="display:flex;gap:10px"><span aria-hidden="true" style="color:#a14b14;font-weight:700">✓</span>Une copie de chaque envoi au titulaire, un rappel si elle n’est pas partie</li>
+          <li style="display:flex;gap:10px"><span aria-hidden="true" style="color:#a14b14;font-weight:700">✓</span>Une correction après envoi crée un rectificatif, l’historique reste visible</li>
+        </ul>
+        <p class="feat">Réservée au titulaire · Incluse dans l’offre Assistant</p>
+      </div>
+      <figure style="flex:1.3 1 520px;margin:0">
+        <div class="win navette" style="padding:26px 28px;display:flex;flex-direction:column;gap:16px">
+          <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px">
+            <div style="display:flex;flex-direction:column"><span style="font-size:19px;font-weight:600">Navette comptable</span><span class="meta">Pharmacie des Tilleuls · janvier</span></div>
+            <span style="display:inline-flex;align-items:center;min-height:30px;padding:0 12px;border-radius:999px;background:#f5dcc4;color:#a14b14;font-size:13px;font-weight:600">À contrôler</span>
+          </div>
+          <div style="display:flex;flex-direction:column">
+            <div style="display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1.1fr) minmax(0,0.8fr);gap:8px;padding-bottom:8px;border-bottom:1px solid #d6dad5;font-size:13px;color:#525852"><span>Salarié</span><span>Travaillées</span><span>Dont</span><span>Absences</span></div>
+              <div style="display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1.1fr) minmax(0,0.8fr);gap:8px;align-items:center;padding:12px 0;font-size:14px">
+                <span style="display:flex;flex-direction:column"><span style="font-weight:600">Claire</span><span class="meta" style="font-size:13px">CDI · 35 h</span></span>
+                <span style="font-weight:600">151 h 40</span>
+                <span class="meta" style="font-size:13px">2 h sup. · 1 garde</span>
+                <span>—</span>
+              </div>
+              <div style="display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1.1fr) minmax(0,0.8fr);gap:8px;align-items:center;padding:12px 0;border-top:1px solid #e1e4e0;font-size:14px">
+                <span style="display:flex;flex-direction:column"><span style="font-weight:600">Marc</span><span class="meta" style="font-size:13px">CDI · 28 h</span></span>
+                <span style="font-weight:600">121 h 20</span>
+                <span class="meta" style="font-size:13px">3 h compl.</span>
+                <span>1 j</span>
+              </div>
+              <div style="display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1.1fr) minmax(0,0.8fr);gap:8px;align-items:center;padding:12px 0;border-top:1px solid #e1e4e0;font-size:14px">
+                <span style="display:flex;flex-direction:column"><span style="font-weight:600">Sonia</span><span class="meta" style="font-size:13px">CDD · 35 h</span></span>
+                <span style="font-weight:600">147 h 30</span>
+                <span class="meta" style="font-size:13px">1 dimanche</span>
+                <span>2 j</span>
+              </div>
+          </div>
+          <div style="padding:12px 14px;border-radius:10px;background:#f1f3f0;font-size:14px;color:#262b26"><span style="font-weight:600">Observations pour le comptable :</span> prime de fin d’année pour Claire.</div>
+          <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:12px">
+            <span class="meta">Lien sécurisé · 7 jours</span>
+            <span style="display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px;border-radius:999px;background:#a14b14;color:#fff;font-size:14px;font-weight:500">Envoyer au comptable</span>
+          </div>
+        </div>
+        <figcaption class="cap">La navette de janvier, calculée depuis les plannings, avant envoi au cabinet. Données fictives.</figcaption>
+      </figure>
+    </div>
     <div style="margin-top:80px;padding-top:32px;border-top:1px solid #c9cfc8;display:flex;flex-wrap:wrap;gap:24px 56px">
       <span style="flex:0 0 180px;font-size:14px;font-weight:600;color:#a14b14">Pour le titulaire</span>
       <div style="flex:1 1 600px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px 40px">
