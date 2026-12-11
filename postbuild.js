@@ -47,10 +47,12 @@ for (const collectionName in collectionPages) {
     for (const file of ['favicon.svg', 'og-image.png', 'robots.txt']) {
         fs.copyFileSync(`${src}/${file}`, `./dist/${file}`);
     }
+    // Pages de confirmation et de désinscription de la newsletter.
+    fs.cpSync(`${src}/newsletter`, './dist/newsletter', { recursive: true });
 
-    // Plan du site : l'accueil et les pages légales, sur l'adresse officielle.
+    // Plan du site : l'accueil seulement (les textes légaux sont sur one.qonti.fr/legal).
     const today = new Date().toISOString().slice(0, 10);
-    const urls = ['/', '/mentions-legales/', '/cgu/', '/cgv/', '/politique-confidentialite/'];
+    const urls = ['/'];
     fs.writeFileSync(
         './dist/sitemap.xml',
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
@@ -78,4 +80,21 @@ for (const collectionName in collectionPages) {
         }
     };
     walk('./dist');
+
+    // Anciens textes légaux (V1) : plus affichés. Pages retirées et adresses redirigées vers
+    // les documents en vigueur de Qonti One.
+    const anciensTextes = {
+        '/mentions-legales': 'https://one.qonti.fr/legal/mentions_legales',
+        '/cgu': 'https://one.qonti.fr/legal/cgu',
+        '/cgv': 'https://one.qonti.fr/legal/cgv',
+        '/politique-confidentialite': 'https://one.qonti.fr/legal/confidentialite',
+    };
+    const redirections = [];
+    for (const [chemin, cible] of Object.entries(anciensTextes)) {
+        fs.rmSync(`./dist${chemin}`, { recursive: true, force: true });
+        redirections.push(`${chemin} ${cible} 301!`, `${chemin}/ ${cible} 301!`, `${chemin}/* ${cible} 301!`);
+    }
+    const fichier = './dist/_redirects';
+    const avant = fs.existsSync(fichier) ? fs.readFileSync(fichier, 'utf8') : '';
+    fs.writeFileSync(fichier, redirections.join('\n') + '\n' + avant);
 }
