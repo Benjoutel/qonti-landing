@@ -43,7 +43,7 @@
   fetch(api+'/newsletter/desinscription',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({jeton:m[1]})})
     .then(function(r){return r.json().catch(function(){return {};}).then(function(b){return {r:r,b:b};});})
     .then(function(x){
-      if(x.r.ok){fin(true,"Vous \u00eates d\u00e9sinscrit","Votre adresse ne recevra plus la newsletter de Qonti. Vous pouvez vous r\u00e9inscrire \u00e0 tout moment depuis qonti.fr.");return;}
+      if(x.r.ok){fin(true,"D\u00e9sinscription effectu\u00e9e","Votre adresse ne recevra plus la newsletter de Qonti. Vous pouvez vous r\u00e9inscrire \u00e0 tout moment depuis qonti.fr.");return;}
       if(x.r.status===410){fin(false,'Ce lien a expiré',"\u00c9crivez-nous \u00e0 contact@qonti.fr et nous vous d\u00e9sinscrirons.");return;}
       if(x.r.status===429){fin(false,'Trop de tentatives','Réessayez dans quelques minutes.');return;}
       fin(false,"Lien invalide","Ce lien de d\u00e9sinscription n\u2019est pas valide. \u00c9crivez-nous \u00e0 contact@qonti.fr et nous vous d\u00e9sinscrirons.");
