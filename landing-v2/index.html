@@ -780,6 +780,8 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open){d.o
 <script>
 (function(){
   var f=document.getElementById('nl-form');if(!f)return;
+  // Inscriptions gérées par Qonti (V2) : qonti.fr → production, toute autre adresse → préproduction.
+  var api=/(^|\.)qonti\.fr$/.test(location.hostname)&&!/^preprod-/.test(location.hostname)?'https://p-identity.qonti.fr':'https://preprod-identity.qonti.fr';
   var email=document.getElementById('nl-email'),ok=document.getElementById('nl-ok'),msg=document.getElementById('nl-msg'),btn=f.querySelector('button');
   function say(t,err){msg.textContent=t;msg.style.color=err?'#a3261d':'#294237';}
   email.addEventListener('input',function(){if(msg.style.color==='rgb(163, 38, 29)')say('');});
@@ -790,9 +792,12 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open){d.o
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){say('Saisissez une adresse e-mail valide.',true);email.focus();return;}
     if(!ok.checked){say('Cochez la case pour accepter de recevoir la newsletter.',true);ok.focus();return;}
     btn.disabled=true;btn.style.opacity='0.7';say('Inscription en cours…');
-    fetch('https://xuxg-5vbc-yysi.p7.xano.io/api:38zi4rlA/requests/newsletter',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:v})})
-      .then(function(r){if(!r.ok)throw new Error(r.status);f.reset();say('Merci, c’est noté ! Vous recevrez les prochaines nouvelles de Qonti.');})
-      .catch(function(){say('L’inscription n’a pas abouti. Réessayez, ou écrivez-nous à contact@qonti.fr.',true);})
+    fetch(api+'/newsletter/inscription',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:v,consentement:true})})
+      .then(function(r){
+        if(r.status===429)throw new Error('Trop de tentatives : réessayez dans quelques minutes.');
+        if(!r.ok)throw new Error('');
+        f.reset();say('Merci ! Un e-mail vient de vous être envoyé : cliquez sur le lien qu’il contient pour confirmer votre inscription.');})
+      .catch(function(err){say((err&&err.message)||'L’inscription n’a pas abouti. Réessayez, ou écrivez-nous à contact@qonti.fr.',true);})
       .then(function(){btn.disabled=false;btn.style.opacity='';});
   });
 })();

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Désinscription de la newsletter · Qonti</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Inter,system-ui,sans-serif;color:#151915;background:#f1f3f0;min-height:100vh;display:flex;flex-direction:column}
+  header{padding:24px 40px}
+  header a{color:#294237;font-weight:600;font-size:20px;text-decoration:none}
+  main{flex:1;display:flex;align-items:center;justify-content:center;padding:24px}
+  .carte{background:#fff;border:1px solid #d6dad5;border-radius:20px;max-width:520px;width:100%;padding:40px;display:flex;flex-direction:column;gap:16px}
+  h1{margin:0;font-size:26px;line-height:1.25;font-weight:600}
+  p{margin:0;font-size:16px;line-height:1.6;color:#383e38}
+  .btn{align-self:flex-start;display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;background:#294237;color:#fff;text-decoration:none;font-weight:500}
+  .erreur h1{color:#a3261d}
+</style>
+</head>
+<body>
+<header><a href="/">Qonti</a></header>
+<main>
+  <div class="carte" id="carte" role="status" aria-live="polite">
+    <h1 id="titre">Désinscription en cours</h1>
+    <p id="texte">Un instant…</p>
+    <a class="btn" href="/">Retour à qonti.fr</a>
+  </div>
+</main>
+<script>
+(function(){
+  var api=/(^|\.)qonti\.fr$/.test(location.hostname)&&!/^preprod-/.test(location.hostname)?'https://p-identity.qonti.fr':'https://preprod-identity.qonti.fr';
+  var m=/(?:^#|&)j=([A-Za-z0-9_-]{43})/.exec(location.hash);
+  // Le jeton est retiré de l'adresse aussitôt lu (historique, partage d'écran).
+  if(location.hash)history.replaceState(null,'',location.pathname);
+  var titre=document.getElementById('titre'),texte=document.getElementById('texte'),carte=document.getElementById('carte');
+  function fin(ok,t,x){titre.textContent=t;texte.textContent=x;if(!ok)carte.className='carte erreur';}
+  if(!m){fin(false,"Lien invalide","Ce lien de d\u00e9sinscription n\u2019est pas valide. \u00c9crivez-nous \u00e0 contact@qonti.fr et nous vous d\u00e9sinscrirons.");return;}
+  fetch(api+'/newsletter/desinscription',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({jeton:m[1]})})
+    .then(function(r){return r.json().catch(function(){return {};}).then(function(b){return {r:r,b:b};});})
+    .then(function(x){
+      if(x.r.ok){fin(true,"Vous \u00eates d\u00e9sinscrit","Votre adresse ne recevra plus la newsletter de Qonti. Vous pouvez vous r\u00e9inscrire \u00e0 tout moment depuis qonti.fr.");return;}
+      if(x.r.status===410){fin(false,'Ce lien a expiré',"\u00c9crivez-nous \u00e0 contact@qonti.fr et nous vous d\u00e9sinscrirons.");return;}
+      if(x.r.status===429){fin(false,'Trop de tentatives','Réessayez dans quelques minutes.');return;}
+      fin(false,"Lien invalide","Ce lien de d\u00e9sinscription n\u2019est pas valide. \u00c9crivez-nous \u00e0 contact@qonti.fr et nous vous d\u00e9sinscrirons.");
+    })
+    .catch(function(){fin(false,'Une erreur est survenue','Réessayez dans quelques instants, ou écrivez-nous à contact@qonti.fr.');});
+})();
+</script>
+</body>
+</html>
